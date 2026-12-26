@@ -1,0 +1,413 @@
+[
+  {
+    "id": "HC-001",
+    "wave": 1,
+    "title": "K3 Quartic Surface X_2^4 Exact Hodge Diamond & Griffiths-Hirzebruch Parity",
+    "claim": "Griffiths Jacobian-ring Hilbert series and Hirzebruch chi_y-genus agree identically on X_2^4 (h^{2,0}=1, h^{1,1}=20, b_2=22, chi=24).",
+    "verdict": "confirmed",
+    "sources": [
+      "griffiths-1969",
+      "hodge-icm-1950",
+      "deligne-clay-2000"
+    ],
+    "metrics": {
+      "middle_hodge": [
+        1,
+        20,
+        1
+      ],
+      "betti": [
+        1,
+        0,
+        22,
+        0,
+        1
+      ],
+      "euler_characteristic": 24,
+      "griffiths_matches_hirzebruch": true
+    },
+    "finding": "Exact parity achieved: X_2^4 has middle Hodge vector [1, 20, 1], b_2 = 22, chi = 24, matching Hirzebruch chi_y = 2 - 20y + 2y^2."
+  },
+  {
+    "id": "HC-002",
+    "wave": 1,
+    "title": "Quintic Calabi-Yau 3-Fold X_3^5 Hodge Diamond & Odd-Dim Euler Parity",
+    "claim": "Quintic threefold X_3^5 in P^4 satisfies h^{1,1}=1, h^{2,1}=101, b_3=204, chi=-200 (even).",
+    "verdict": "confirmed",
+    "sources": [
+      "griffiths-1969",
+      "deligne-clay-2000"
+    ],
+    "metrics": {
+      "middle_hodge": [
+        1,
+        101,
+        101,
+        1
+      ],
+      "h11": 1,
+      "h21": 101,
+      "betti": [
+        1,
+        0,
+        1,
+        204,
+        1,
+        0,
+        1
+      ],
+      "euler_characteristic": -200
+    },
+    "finding": "Verified X_3^5: h^{3,0}=1, h^{2,1}=101, b_3=204 (even by Hodge symmetry), chi=-200."
+  },
+  {
+    "id": "HC-003",
+    "wave": 1,
+    "title": "Cubic Fourfold X_4^3 & Quartic Fourfold X_4^4 Hodge Diamonds",
+    "claim": "Cubic fourfold has K3-type middle cohomology [0,1,21,1,0] (chi=27), while quartic fourfold jumps to [0,21,142,21,0] (chi=188).",
+    "verdict": "confirmed",
+    "sources": [
+      "griffiths-1969",
+      "deligne-clay-2000"
+    ],
+    "metrics": {
+      "cubic_4fold_middle": [
+        0,
+        1,
+        21,
+        1,
+        0
+      ],
+      "cubic_4fold_chi": 27,
+      "cubic_4fold_hodge_level": 2,
+      "quartic_4fold_middle": [
+        0,
+        21,
+        142,
+        21,
+        0
+      ],
+      "quartic_4fold_chi": 188,
+      "quartic_4fold_hodge_level": 2
+    },
+    "finding": "Both X_4^3 (h^{2,2}=21, chi=27) and X_4^4 (h^{2,2}=142, chi=188) have Hodge level 2 (h^{4,0}=0), explaining why cubic fourfolds share K3-like Hodge theory."
+  },
+  {
+    "id": "HC-004",
+    "wave": 1,
+    "title": "Complete Intersection Hodge Diamonds via Exact Hirzebruch chi_y-Genus",
+    "claim": "Hirzebruch's generating function reproduces K3 complete intersections X_2(2,3) & X_2(2,2,2), del Pezzo X_2(2,2), and CY3s X_3(2,4) & X_3(3,3).",
+    "verdict": "confirmed",
+    "sources": [
+      "griffiths-1969",
+      "hodge-icm-1950"
+    ],
+    "metrics": {
+      "X_2(2,3)_middle": [
+        1,
+        20,
+        1
+      ],
+      "X_2(2,2,2)_middle": [
+        1,
+        20,
+        1
+      ],
+      "X_2(2,2)_h11_chi": [
+        6,
+        8
+      ],
+      "X_3(2,4)_h21_chi": [
+        89,
+        -176
+      ],
+      "X_3(3,3)_h21_chi": [
+        73,
+        -144
+      ]
+    },
+    "finding": "All 5 complete intersections match textbook Hodge numbers identically: X_2(2,3) and X_2(2,2,2) have K3 diamonds [1,20,1]; X_3(2,4) has chi=-176; X_3(3,3) has chi=-144."
+  },
+  {
+    "id": "HC-005",
+    "wave": 1,
+    "title": "25-Hypersurface Universal Verification: Hodge, Serre, Poincare & Hard Lefschetz",
+    "claim": "All 25 smooth projective hypersurfaces X_n^d (1<=n<=5, 1<=d<=5) satisfy Hodge symmetry, Serre duality, Poincare duality, Hard Lefschetz, and even chi for odd n.",
+    "verdict": "confirmed",
+    "sources": [
+      "hodge-icm-1950",
+      "lefschetz-1924",
+      "griffiths-1969"
+    ],
+    "metrics": {
+      "tested_varieties": 25,
+      "hodge_symmetry_all_pass": true,
+      "serre_duality_all_pass": true,
+      "poincare_duality_all_pass": true,
+      "hard_lefschetz_all_pass": true,
+      "odd_dim_euler_even_all_pass": true
+    },
+    "finding": "100% pass across all 25 hypersurfaces (dimensions 1..5, degrees 1..5) with zero violations."
+  },
+  {
+    "id": "HC-006",
+    "wave": 1,
+    "title": "Discrete Hodge-de Rham Laplacian & Orthogonal Decomposition on S^2 and T^2",
+    "claim": "Discrete cochain Laplacians satisfy d^2=0, dim ker(Delta_k) = b_k(Q), and exact orthogonal decomposition C^1 = im(d_0) (+) im(d_1^*) (+) H^1.",
+    "verdict": "confirmed",
+    "sources": [
+      "hodge-icm-1950",
+      "yang-mills-lab-bridge"
+    ],
+    "metrics": {
+      "S2_harmonic_dims": [
+        1,
+        0,
+        1
+      ],
+      "S2_c1_decomp": {
+        "exact": 3,
+        "coexact": 3,
+        "harmonic": 0,
+        "total": 6,
+        "expected": 6
+      },
+      "S2_orth_residual": 2.9830208972106155e-16,
+      "T2_harmonic_dims": [
+        1,
+        2,
+        1
+      ],
+      "T2_c1_decomp": {
+        "exact": 8,
+        "coexact": 17,
+        "harmonic": 2,
+        "total": 27,
+        "expected": 27
+      },
+      "T2_orth_residual": 8.167562736449718e-16
+    },
+    "finding": "Exact discrete Hodge theorem verified: S^2 gives ker(Delta)=[1,0,1], T^2 gives [1,2,1], orthogonal decomposition residuals < 1e-15."
+  },
+  {
+    "id": "HC-007",
+    "wave": 1,
+    "title": "Naive Integral / Torsion-Free Hodge Hypothesis (Atiyah-Hirzebruch Torsion Model)",
+    "claim": "Naive claim: harmonic forms ker(Delta_k) capture all integral homology classes H_k(K, Z) without torsion loss.",
+    "verdict": "refuted",
+    "sources": [
+      "atiyah-hirzebruch-1962",
+      "deligne-clay-2000"
+    ],
+    "metrics": {
+      "RP2_f_vector": [
+        6,
+        15,
+        10
+      ],
+      "RP2_harmonic_Q": [
+        1,
+        0,
+        0
+      ],
+      "RP2_H1_Z_torsion": [
+        2
+      ],
+      "moore_p2_torsion": [
+        2
+      ],
+      "moore_p3_torsion": [
+        3
+      ],
+      "moore_p5_torsion": [
+        5
+      ],
+      "all_moore_harmonic_Q_vanish": true
+    },
+    "finding": "REFUTED: Exact Smith Normal Form detects H_1(RP^2, Z) = Z/2Z and H_1(M(Z/pZ,1), Z) = Z/pZ while ker(Delta_1) = 0 over Q. Models Atiyah-Hirzebruch (1962): torsion classes vanish in H^*(X, C) (vacuously Hodge) yet obstruct integral algebraicity, forcing Q-coefficients in the Clay statement."
+  },
+  {
+    "id": "HC-008",
+    "wave": 1,
+    "title": "Cross-Oracle Parity: Griffiths Jacobian Ring vs. Shioda Fermat Characters",
+    "claim": "Griffiths polynomial dimensions and Shioda character counts agree 100% on both h_prim^{m,m} and b_{2m,prim} across n in {2,4}, d in {3..8}.",
+    "verdict": "confirmed",
+    "sources": [
+      "griffiths-1969",
+      "shioda-1979"
+    ],
+    "metrics": {
+      "pairs_checked": 12,
+      "all_exact_match": true,
+      "sample_checks": [
+        {
+          "n": 4,
+          "d": 5,
+          "h_prim_griffiths": 580,
+          "h_prim_shioda": 580,
+          "b_prim_griffiths": 820,
+          "b_prim_shioda": 820,
+          "match": true
+        },
+        {
+          "n": 4,
+          "d": 6,
+          "h_prim_griffiths": 1751,
+          "h_prim_shioda": 1751,
+          "b_prim_griffiths": 2605,
+          "b_prim_shioda": 2605,
+          "match": true
+        },
+        {
+          "n": 4,
+          "d": 7,
+          "h_prim_griffiths": 4332,
+          "h_prim_shioda": 4332,
+          "b_prim_griffiths": 6666,
+          "b_prim_shioda": 6666,
+          "match": true
+        },
+        {
+          "n": 4,
+          "d": 8,
+          "h_prim_griffiths": 9331,
+          "h_prim_shioda": 9331,
+          "b_prim_griffiths": 14707,
+          "b_prim_shioda": 14707,
+          "match": true
+        }
+      ]
+    },
+    "finding": "12/12 exact matches between Griffiths Jacobian ring and Shioda character enumeration across surfaces and fourfolds (d=3..8)."
+  },
+  {
+    "id": "HC-009",
+    "wave": 1,
+    "title": "Hodge Level Jump & h^{2,2}/b_4 Concentration Drop on Fourfolds X_4^d (d=3..10)",
+    "claim": "Testing whether h^{2,2} continues to dominate H^4(X_4^d) at K3-like levels as degree d increases.",
+    "verdict": "surprising_twist",
+    "sources": [
+      "griffiths-1969",
+      "deligne-clay-2000"
+    ],
+    "metrics": {
+      "profile": [
+        {
+          "d": 3,
+          "h40": 0,
+          "h31": 1,
+          "h22": 21,
+          "b4": 23,
+          "h22_over_b4": 0.913043,
+          "hodge_level": 2
+        },
+        {
+          "d": 4,
+          "h40": 0,
+          "h31": 21,
+          "h22": 142,
+          "b4": 184,
+          "h22_over_b4": 0.771739,
+          "hodge_level": 2
+        },
+        {
+          "d": 5,
+          "h40": 0,
+          "h31": 120,
+          "h22": 581,
+          "b4": 821,
+          "h22_over_b4": 0.707674,
+          "hodge_level": 2
+        },
+        {
+          "d": 6,
+          "h40": 1,
+          "h31": 426,
+          "h22": 1752,
+          "b4": 2606,
+          "h22_over_b4": 0.672295,
+          "hodge_level": 4
+        },
+        {
+          "d": 7,
+          "h40": 6,
+          "h31": 1161,
+          "h22": 4333,
+          "b4": 6667,
+          "h22_over_b4": 0.649918,
+          "hodge_level": 4
+        },
+        {
+          "d": 8,
+          "h40": 21,
+          "h31": 2667,
+          "h22": 9332,
+          "b4": 14708,
+          "h22_over_b4": 0.634485,
+          "hodge_level": 4
+        },
+        {
+          "d": 9,
+          "h40": 56,
+          "h31": 5432,
+          "h22": 18153,
+          "b4": 29129,
+          "h22_over_b4": 0.623193,
+          "hodge_level": 4
+        },
+        {
+          "d": 10,
+          "h40": 126,
+          "h31": 10116,
+          "h22": 32662,
+          "b4": 53146,
+          "h22_over_b4": 0.614571,
+          "hodge_level": 4
+        }
+      ],
+      "d3_h22_ratio": 0.913043,
+      "d10_h22_ratio": 0.614571,
+      "asymptotic_eulerian_limit": 0.55,
+      "h40_onset_degree": 6
+    },
+    "finding": "SURPRISING TWIST: h^{2,2}/b_4 drops steeply from 91.3% (d=3) to 61.5% (d=10, approaching the Eulerian limit 66/120 = 55.0%), and at d=6 the Hodge level abruptly jumps from 2 to 4 (h^{4,0}=1 turns on: X_4^6 is the Calabi-Yau fourfold!), sharply separating K3-like low-degree fourfolds from general-type fourfolds."
+  },
+  {
+    "id": "HC-010",
+    "wave": 1,
+    "title": "Hodge Laplacian Spectral Gap Scaling (1/L^2) vs. Topological Invariance on T^2",
+    "claim": "Mesh refinement on T^2 (3x3, 4x4, 5x5) preserves dim ker(Delta_1) = 2 identically while the first nonzero eigenvalue decays as O(1/L^2).",
+    "verdict": "confirmed",
+    "sources": [
+      "hodge-icm-1950",
+      "pnp-lab-bridge",
+      "yang-mills-lab-bridge"
+    ],
+    "metrics": {
+      "torus_refinement": [
+        {
+          "grid": 3,
+          "n_edges": 27,
+          "harmonic_dim_1": 2,
+          "spectral_gap_delta1": 1.267949,
+          "gap_times_grid_sq": 11.4115
+        },
+        {
+          "grid": 4,
+          "n_edges": 48,
+          "harmonic_dim_1": 2,
+          "spectral_gap_delta1": 0.763932,
+          "gap_times_grid_sq": 12.2229
+        },
+        {
+          "grid": 5,
+          "n_edges": 75,
+          "harmonic_dim_1": 2,
+          "spectral_gap_delta1": 0.502788,
+          "gap_times_grid_sq": 12.5697
+        }
+      ]
+    },
+    "finding": "Topological Betti invariant b_1=2 stays locked across all refinements while lambda_1(Delta_1) decays monotonically as ~c/L^2, bridging discrete Hodge theory to spectral graph barriers in pnp-lab and continuum mass-gap scaling in yang-mills-lab."
+  }
+]

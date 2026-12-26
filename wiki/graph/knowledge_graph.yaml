@@ -1,0 +1,154 @@
+version: 1
+updated: "2026-12-26"
+lab: hodge-lab
+nodes:
+  - id: hodge-conjecture-root
+    label: "The Hodge Conjecture (Main Area)"
+    area: hodge
+    kind: root
+    depth: deep
+    summary: "On a smooth projective complex variety X, is every rational (p,p)-Hodge class in H^{p,p}(X) cap H^{2p}(X, Q) a rational linear combination of algebraic cycle classes?"
+    key_takeaway: "Campaign 1 (HC-001..HC-030) maps both the exact computational successes (Lefschetz (1,1), prime Fermat, g<=3 abelian) and the 4 load-bearing walls (integral torsion, Kahler non-projectivity, Stickelberger composite kernel, exceptional Weil classes)."
+    wiki_page: wiki/research/campaign1-hodge-conjecture.md
+    code_ref: scripts/run_campaign1_hodge.py
+    x: 0.50
+    y: 0.08
+
+  - id: hodge-griffiths-diamond
+    label: "Hodge Diamonds, Griffiths Jacobian Rings & Hirzebruch chi_y"
+    area: hodge
+    kind: mechanism
+    depth: deep
+    summary: "Exact middle-cohomology Hodge numbers h^{p,q} via Griffiths' Jacobian ring Hilbert series and Hirzebruch's chi_y-genus for hypersurfaces and complete intersections."
+    key_takeaway: "Verified across 25 hypersurfaces and 5 complete intersections; fourfold Hodge level jumps abruptly from 2 to 4 at d=6 (X_4^6 Calabi-Yau)."
+    wiki_page: wiki/research/campaign1-hodge-conjecture.md
+    code_ref: src/hodge_lab/hodge_diamond.py
+    bridges_to:
+      - pnp:vp-vs-vnp
+      - pnp:c5-geom-polytope
+    x: 0.22
+    y: 0.25
+
+  - id: hodge-discrete-laplacian
+    label: "Discrete Hodge-de Rham Laplacian & Spectral Decomposition"
+    area: hodge
+    kind: mechanism
+    depth: deep
+    summary: "Exact cochain complex d_1 d_0 = 0, discrete Laplacian Delta_1 = d_0 d_0^T + d_1^T d_1, orthogonal decomposition C^1 = im(d_0) (+) im(d_1^T) (+) ker(Delta_1), and Lean 4 constructive proofs."
+    key_takeaway: "Machine-checked in lean/HodgeLab/CochainComplex.lean (zero Classical.choice); torus refinement locks b_1=2 while lambda_1(Delta_1) ~ c/L^2."
+    wiki_page: wiki/research/campaign1-hodge-conjecture.md
+    code_ref: src/hodge_lab/cochain_hodge.py
+    bridges_to:
+      - pnp:c5-geom-spectral
+      - yang-mills:ym-instanton-hodge
+      - yang-mills:ym-lattice-gap
+    x: 0.78
+    y: 0.25
+
+  - id: hodge-integral-torsion-wall
+    label: "Barrier 1: Integral Hodge Torsion (Atiyah-Hirzebruch 1962)"
+    area: hodge
+    kind: barrier
+    depth: deep
+    summary: "Why the Integral Hodge Conjecture fails: integer torsion classes vanish in H^*(X, C) (vacuously Hodge) yet obstruct integral algebraic cycles."
+    key_takeaway: "HC-007 REFUTED naive integral harmony: exact SNF detects H_1(RP^2, Z)=Z/2Z and M(Z/pZ, 1) while ker(Delta_1)=0 over Q, proving Q-coefficients are mandatory."
+    wiki_page: wiki/research/campaign1-hodge-conjecture.md
+    code_ref: src/hodge_lab/cochain_hodge.py
+    x: 0.85
+    y: 0.48
+
+  - id: hodge-fermat-shioda
+    label: "Fermat Hypersurface Shioda Character-Sum Lab (X_n^d)"
+    area: hodge
+    kind: concept
+    depth: deep
+    summary: "Exact enumeration of rational Hodge characters B_n^d under (Z/dZ)^x action, contrasting Shioda's Prime-Degree Theorem against composite-degree sporadic Hodge classes."
+    key_takeaway: "Primes p in {3,5,7,11,13} and d=4 are 100% standard; d=9 has 2,880 non-standard classes rescued by induction; d=6,8,10,12,15,21 spawn genuine indecomposable sporadic orbits."
+    wiki_page: wiki/research/campaign1-hodge-conjecture.md
+    code_ref: src/hodge_lab/fermat_shioda.py
+    bridges_to:
+      - pnp:c5-geom-polytope
+    x: 0.20
+    y: 0.52
+
+  - id: hodge-stickelberger-kernel
+    label: "Barrier 2: Composite-Degree Stickelberger Character-Sum Kernel"
+    area: hodge
+    kind: barrier
+    depth: deep
+    summary: "Exact Q-nullity of the Shioda weight constraint matrix M_d explains mechanistically why prime degrees force decomposability (L(1,chi)!=0) while composites spawn sporadic Hodge classes."
+    key_takeaway: "HC-013 REFUTED universal decomposability; nullity(M_d) = 0 for primes/d=4 vs. 1,1,1,2,3,3,4 for d=6,8,9,10,12,15,21. Lean 4 verifies sporadic witnesses on X_4^6, X_4^12, X_4^21."
+    wiki_page: wiki/research/campaign1-hodge-conjecture.md
+    code_ref: lean/HodgeLab/FermatShioda.lean
+    x: 0.18
+    y: 0.78
+
+  - id: hodge-voisin-kahler-wall
+    label: "Barrier 3: Voisin's Kahler vs. Projective Obstruction"
+    area: hodge
+    kind: barrier
+    depth: deep
+    summary: "Compact Kahler manifolds without positive polarization can have zero algebraic curves or indefinite (1,1)-classes, refuting Kahler generalizations of the Hodge Conjecture."
+    key_takeaway: "HC-022 REFUTED Kahler algebraicity: generic complex 2-torus has h^{1,1}=4 yet NS(T)=0; indefinite torus has NS=1 with signature (-, +), proving projectivity is non-negotiable."
+    wiki_page: wiki/research/campaign1-hodge-conjecture.md
+    code_ref: src/hodge_lab/abelian_weil.py
+    x: 0.52
+    y: 0.48
+
+  - id: hodge-weil-fourfolds
+    label: "Barrier 4: Exceptional Weil Classes on Abelian Fourfolds (g=4)"
+    area: hodge
+    kind: frontier
+    depth: deep
+    summary: "Polarized abelian fourfolds of Weil type (signature (2,2) over K=Q(sqrt(-d))) exhibit a 2-dim rational Hodge subspace W_K strictly outside Sym^2 NS(A)."
+    key_takeaway: "HC-024 REFUTED divisor generation (NS=1, Sym^2 NS=1 < 3 = Hdg^2); HC-026 constructs a live OPEN non-split discriminant instance (Q(sqrt(-3)), disc=2); HC-025 shows CM degeneration Z->0 absorbs Weil classes."
+    wiki_page: wiki/research/campaign1-hodge-conjecture.md
+    code_ref: src/hodge_lab/abelian_weil.py
+    bridges_to:
+      - pnp:vp-vs-vnp
+      - yang-mills:ym-instanton-hodge
+    x: 0.65
+    y: 0.78
+
+edges:
+  - id: q-hc-01
+    from: hodge-conjecture-root
+    to: hodge-griffiths-diamond
+    question: "How do Griffiths Jacobian rings and Hirzebruch chi_y compute exact middle Hodge numbers and Hodge level jumps?"
+    status: answered
+
+  - id: q-hc-02
+    from: hodge-conjecture-root
+    to: hodge-discrete-laplacian
+    question: "How does the discrete Hodge-de Rham Laplacian realize harmonic cohomology constructively in Python and Lean 4?"
+    status: answered
+
+  - id: q-hc-03
+    from: hodge-discrete-laplacian
+    to: hodge-integral-torsion-wall
+    question: "Why does the Integral Hodge Conjecture fail under torsion while the Clay statement requires Q-coefficients?"
+    status: answered
+
+  - id: q-hc-04
+    from: hodge-griffiths-diamond
+    to: hodge-fermat-shioda
+    question: "Which Fermat hypersurface Hodge classes decompose into linear subspaces vs. Shioda inductive cycles?"
+    status: answered
+
+  - id: q-hc-05
+    from: hodge-fermat-shioda
+    to: hodge-stickelberger-kernel
+    question: "What algebraic kernel causes sporadic indecomposable Hodge classes on composite-degree Fermat fourfolds X_4^d?"
+    status: partial
+
+  - id: q-hc-06
+    from: hodge-conjecture-root
+    to: hodge-voisin-kahler-wall
+    question: "Why is projectivity (Riemann positivity) strictly required and why does the Kahler Hodge Conjecture fail?"
+    status: answered
+
+  - id: q-hc-07
+    from: hodge-voisin-kahler-wall
+    to: hodge-weil-fourfolds
+    question: "Even on smooth projective abelian fourfolds, can divisor products Sym^2 NS(A) fail to span Hdg^2(A), leaving open Weil classes?"
+    status: open

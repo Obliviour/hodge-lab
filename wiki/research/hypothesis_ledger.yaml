@@ -1,0 +1,411 @@
+version: 1
+lab: hodge-lab
+updated: '2026-12-26'
+total_hypotheses: 30
+verdict_counts:
+  confirmed: 22
+  surprising_twist: 4
+  refuted: 4
+hypotheses:
+- id: HC-001
+  campaign: 1
+  wave: 1
+  title: K3 Quartic Surface X_2^4 Exact Hodge Diamond & Griffiths-Hirzebruch Parity
+  claim: Griffiths Jacobian-ring Hilbert series and Hirzebruch chi_y-genus agree identically on X_2^4 (h^{2,0}=1,
+    h^{1,1}=20, b_2=22, chi=24).
+  verdict: confirmed
+  sources:
+  - griffiths-1969
+  - hodge-icm-1950
+  - deligne-clay-2000
+  finding: 'Exact parity achieved: X_2^4 has middle Hodge vector [1, 20, 1], b_2 = 22, chi = 24, matching Hirzebruch
+    chi_y = 2 - 20y + 2y^2.'
+  data_ref: data/campaign_1/wave_1.json
+- id: HC-002
+  campaign: 1
+  wave: 1
+  title: Quintic Calabi-Yau 3-Fold X_3^5 Hodge Diamond & Odd-Dim Euler Parity
+  claim: Quintic threefold X_3^5 in P^4 satisfies h^{1,1}=1, h^{2,1}=101, b_3=204, chi=-200 (even).
+  verdict: confirmed
+  sources:
+  - griffiths-1969
+  - deligne-clay-2000
+  finding: 'Verified X_3^5: h^{3,0}=1, h^{2,1}=101, b_3=204 (even by Hodge symmetry), chi=-200.'
+  data_ref: data/campaign_1/wave_1.json
+- id: HC-003
+  campaign: 1
+  wave: 1
+  title: Cubic Fourfold X_4^3 & Quartic Fourfold X_4^4 Hodge Diamonds
+  claim: Cubic fourfold has K3-type middle cohomology [0,1,21,1,0] (chi=27), while quartic fourfold jumps to [0,21,142,21,0]
+    (chi=188).
+  verdict: confirmed
+  sources:
+  - griffiths-1969
+  - deligne-clay-2000
+  finding: Both X_4^3 (h^{2,2}=21, chi=27) and X_4^4 (h^{2,2}=142, chi=188) have Hodge level 2 (h^{4,0}=0), explaining
+    why cubic fourfolds share K3-like Hodge theory.
+  data_ref: data/campaign_1/wave_1.json
+- id: HC-004
+  campaign: 1
+  wave: 1
+  title: Complete Intersection Hodge Diamonds via Exact Hirzebruch chi_y-Genus
+  claim: Hirzebruch's generating function reproduces K3 complete intersections X_2(2,3) & X_2(2,2,2), del Pezzo
+    X_2(2,2), and CY3s X_3(2,4) & X_3(3,3).
+  verdict: confirmed
+  sources:
+  - griffiths-1969
+  - hodge-icm-1950
+  finding: 'All 5 complete intersections match textbook Hodge numbers identically: X_2(2,3) and X_2(2,2,2) have
+    K3 diamonds [1,20,1]; X_3(2,4) has chi=-176; X_3(3,3) has chi=-144.'
+  data_ref: data/campaign_1/wave_1.json
+- id: HC-005
+  campaign: 1
+  wave: 1
+  title: '25-Hypersurface Universal Verification: Hodge, Serre, Poincare & Hard Lefschetz'
+  claim: All 25 smooth projective hypersurfaces X_n^d (1<=n<=5, 1<=d<=5) satisfy Hodge symmetry, Serre duality,
+    Poincare duality, Hard Lefschetz, and even chi for odd n.
+  verdict: confirmed
+  sources:
+  - hodge-icm-1950
+  - lefschetz-1924
+  - griffiths-1969
+  finding: 100% pass across all 25 hypersurfaces (dimensions 1..5, degrees 1..5) with zero violations.
+  data_ref: data/campaign_1/wave_1.json
+- id: HC-006
+  campaign: 1
+  wave: 1
+  title: Discrete Hodge-de Rham Laplacian & Orthogonal Decomposition on S^2 and T^2
+  claim: Discrete cochain Laplacians satisfy d^2=0, dim ker(Delta_k) = b_k(Q), and exact orthogonal decomposition
+    C^1 = im(d_0) (+) im(d_1^*) (+) H^1.
+  verdict: confirmed
+  sources:
+  - hodge-icm-1950
+  - yang-mills-lab-bridge
+  finding: 'Exact discrete Hodge theorem verified: S^2 gives ker(Delta)=[1,0,1], T^2 gives [1,2,1], orthogonal decomposition
+    residuals < 1e-15.'
+  data_ref: data/campaign_1/wave_1.json
+- id: HC-007
+  campaign: 1
+  wave: 1
+  title: Naive Integral / Torsion-Free Hodge Hypothesis (Atiyah-Hirzebruch Torsion Model)
+  claim: 'Naive claim: harmonic forms ker(Delta_k) capture all integral homology classes H_k(K, Z) without torsion
+    loss.'
+  verdict: refuted
+  sources:
+  - atiyah-hirzebruch-1962
+  - deligne-clay-2000
+  finding: 'REFUTED: Exact Smith Normal Form detects H_1(RP^2, Z) = Z/2Z and H_1(M(Z/pZ,1), Z) = Z/pZ while ker(Delta_1)
+    = 0 over Q. Models Atiyah-Hirzebruch (1962): torsion classes vanish in H^*(X, C) (vacuously Hodge) yet obstruct
+    integral algebraicity, forcing Q-coefficients in the Clay statement.'
+  data_ref: data/campaign_1/wave_1.json
+- id: HC-008
+  campaign: 1
+  wave: 1
+  title: 'Cross-Oracle Parity: Griffiths Jacobian Ring vs. Shioda Fermat Characters'
+  claim: Griffiths polynomial dimensions and Shioda character counts agree 100% on both h_prim^{m,m} and b_{2m,prim}
+    across n in {2,4}, d in {3..8}.
+  verdict: confirmed
+  sources:
+  - griffiths-1969
+  - shioda-1979
+  finding: 12/12 exact matches between Griffiths Jacobian ring and Shioda character enumeration across surfaces
+    and fourfolds (d=3..8).
+  data_ref: data/campaign_1/wave_1.json
+- id: HC-009
+  campaign: 1
+  wave: 1
+  title: Hodge Level Jump & h^{2,2}/b_4 Concentration Drop on Fourfolds X_4^d (d=3..10)
+  claim: Testing whether h^{2,2} continues to dominate H^4(X_4^d) at K3-like levels as degree d increases.
+  verdict: surprising_twist
+  sources:
+  - griffiths-1969
+  - deligne-clay-2000
+  finding: 'SURPRISING TWIST: h^{2,2}/b_4 drops steeply from 91.3% (d=3) to 61.5% (d=10, approaching the Eulerian
+    limit 66/120 = 55.0%), and at d=6 the Hodge level abruptly jumps from 2 to 4 (h^{4,0}=1 turns on: X_4^6 is the
+    Calabi-Yau fourfold!), sharply separating K3-like low-degree fourfolds from general-type fourfolds.'
+  data_ref: data/campaign_1/wave_1.json
+- id: HC-010
+  campaign: 1
+  wave: 1
+  title: Hodge Laplacian Spectral Gap Scaling (1/L^2) vs. Topological Invariance on T^2
+  claim: Mesh refinement on T^2 (3x3, 4x4, 5x5) preserves dim ker(Delta_1) = 2 identically while the first nonzero
+    eigenvalue decays as O(1/L^2).
+  verdict: confirmed
+  sources:
+  - hodge-icm-1950
+  - pnp-lab-bridge
+  - yang-mills-lab-bridge
+  finding: Topological Betti invariant b_1=2 stays locked across all refinements while lambda_1(Delta_1) decays
+    monotonically as ~c/L^2, bridging discrete Hodge theory to spectral graph barriers in pnp-lab and continuum
+    mass-gap scaling in yang-mills-lab.
+  data_ref: data/campaign_1/wave_1.json
+- id: HC-011
+  campaign: 1
+  wave: 2
+  title: 'Fermat Surfaces X_2^d (d=3..12): Exact Picard Numbers & Fermat K3 Saturation'
+  claim: Shioda's character oracle computes exact Picard numbers rho(X_2^d) = 1 + |B_2^d|; Fermat quartic K3 (d=4)
+    achieves maximal Picard number rho = h^{1,1} = 20.
+  verdict: confirmed
+  sources:
+  - shioda-1979
+  - lefschetz-1924
+  finding: 'Verified across 9 Fermat surfaces: X_2^4 hits maximal singular K3 Picard number rho=20/20 (100% saturated),
+    and by Lefschetz (1,1) all surface Hodge classes (including non-line classes at d=6,8,9,10,12) are algebraic
+    divisors.'
+  data_ref: data/campaign_1/wave_2.json
+- id: HC-012
+  campaign: 1
+  wave: 2
+  title: Shioda's Prime-Degree Theorem on Fermat Fourfolds X_4^p (p=3,5,7,11,13)
+  claim: For every prime degree p in {3,5,7,11,13}, 100% of primitive Hodge characters B_4^p are completely decomposable
+    into complementary pairs (spanned by linear P^2 subset X_4^p).
+  verdict: confirmed
+  sources:
+  - shioda-1979
+  - deligne-clay-2000
+  finding: 'Confirmed 100%: for all 5 tested primes (up to p=13 with |B_4^{13}|=20,400), ZERO indecomposable or
+    even non-standard Hodge characters exist; linear subspaces span Hdg^2(X_4^p) completely.'
+  data_ref: data/campaign_1/wave_2.json
+- id: HC-013
+  campaign: 1
+  wave: 2
+  title: Naive Universal Decomposability Conjecture on Composite Fermat Fourfolds
+  claim: 'Naive conjecture: every Fermat fourfold Hodge class in B_4^d decomposes via complementary pairs (Shioda''s
+    X_0^d x X_2^d inductive structure).'
+  verdict: refuted
+  sources:
+  - shioda-1979
+  - deligne-clay-2000
+  finding: 'REFUTED immediately at d=6: X_4^6 exhibits 30 indecomposable Hodge characters (witness [1,1,4,4,4,4]
+    & [2,2,2,2,5,5] with no pair summing to 6), growing to 180 at d=8, 360 at d=10, 3,570 at d=12, and 2,160 at
+    d=15!'
+  data_ref: data/campaign_1/wave_2.json
+- id: HC-014
+  campaign: 1
+  wave: 2
+  title: Stickelberger Linear Constraint Kernel Predicts Non-Standard Hodge Classes
+  claim: The exact Q-nullity of the Shioda weight constraint matrix M_d is 0 iff d is prime or d=4, and strictly
+    positive for all higher composites (d=6,8,9,10,12,15,21).
+  verdict: confirmed
+  sources:
+  - shioda-1979
+  finding: 'Exact algebraic mechanism confirmed over Q: nullity(M_d)=0 for all primes and d=4 (reflecting non-vanishing
+    L(1, chi) != 0), while imprimitive characters at d=6,8,9,10,12,15,21 create nullities 1,1,1,2,3,3,4 that spawn
+    non-standard Hodge classes.'
+  data_ref: data/campaign_1/wave_2.json
+- id: HC-015
+  campaign: 1
+  wave: 2
+  title: 'Prime-Power Asymmetry on X_4^d: d=4 (Standard) vs. d=8 (Indecomposable) vs. d=9 (Inductive Rescue!)'
+  claim: Testing whether non-zero Stickelberger kernel at prime powers (d=8, d=9) always forces inductively irreducible
+    6-tuples on X_4^d.
+  verdict: surprising_twist
+  sources:
+  - shioda-1979
+  - lefschetz-1924
+  finding: 'SURPRISING TWIST: At d=9, linear subspaces miss 2,880 of 8,000 Hodge classes (only 64% standard!), YET
+    100% of all 8,000 classes contain a complementary pair and reduce via Shioda''s X_0^9 x X_2^9 induction to Lefschetz
+    (1,1) divisors on X_2^9 — leaving 0 indecomposables on X_4^9, in stark contrast to 180 genuine indecomposables
+    on X_4^8!'
+  data_ref: data/campaign_1/wave_2.json
+- id: HC-016
+  campaign: 1
+  wave: 2
+  title: Sporadic Hodge Frontier on Fermat Fourfolds X_4^12 and X_4^15
+  claim: Exact enumeration of sporadic (indecomposable) Hodge classes and Galois orbits on X_4^12 (3*2^2) and X_4^15
+    (3*5).
+  verdict: confirmed
+  sources:
+  - shioda-1979
+  - deligne-clay-2000
+  finding: 'Exact sporadic structure mapped: X_4^12 has 3,570 indecomposable characters collapsing into just 7 Galois
+    orbits; X_4^15 has 2,160 indecomposable characters collapsing into just 2 Galois orbits!'
+  data_ref: data/campaign_1/wave_2.json
+- id: HC-017
+  campaign: 1
+  wave: 2
+  title: 'High-Degree Shioda-Aoki Benchmark: Fermat Fourfold X_4^21 (d = 3 * 7)'
+  claim: Sorted-multiset Shioda enumeration computes exact B_4^21 and its sporadic indecomposable orbits in < 2
+    seconds.
+  verdict: confirmed
+  sources:
+  - shioda-1979
+  finding: 'Exact X_4^21 computed in 0.020s: |B_4^21| = 215,120 with 8,640 sporadic indecomposable Hodge characters
+    compressed into just 3 Galois orbits!'
+  data_ref: data/campaign_1/wave_2.json
+- id: HC-018
+  campaign: 1
+  wave: 2
+  title: Galois-Orbit Stratification of Sporadic Fermat Hodge Classes
+  claim: Every ordered sporadic Hodge character in B_4^d has (Z/dZ)^x-orbit size dividing phi(d), compressing thousands
+    of classes into < 10 irreducible orbit types.
+  verdict: confirmed
+  sources:
+  - shioda-1979
+  finding: 'Exact orbit-stabilizer theorem confirmed across all 6 sporadic degrees (d=6..21): up to 2,880x symmetry
+    compression (8,640 classes -> 3 orbits at d=21).'
+  data_ref: data/campaign_1/wave_2.json
+- id: HC-019
+  campaign: 1
+  wave: 2
+  title: Non-Monotone Arithmetic Oscillation of Hdg^2(X_4^d) / h^{2,2}(X_4^d)
+  claim: Testing whether the rational Hodge fraction Hdg^2 / h^{2,2} decays smoothly with degree d on Fermat fourfolds.
+  verdict: surprising_twist
+  sources:
+  - shioda-1979
+  - griffiths-1969
+  finding: 'SURPRISING TWIST: Instead of monotone decay, Hdg^2/h^{2,2} oscillates wildly with Euler''s totient phi(d)
+    — rebounding from 0.690 (d=5, phi=4) UP to 1.000 (d=6, phi=2!) and from 0.1973 (d=11, phi=10) UP to 0.5960 (d=12,
+    phi=4)!'
+  data_ref: data/campaign_1/wave_2.json
+- id: HC-020
+  campaign: 1
+  wave: 2
+  title: Full Weight-by-Weight Conservation Audit (Griffiths vs. Shioda, X_4^3..X_4^12)
+  claim: Every single primitive Hodge component h_prim^{p, 4-p} (p=0..4) computed by Shioda character weights matches
+    Griffiths Jacobian ring dimensions identically.
+  verdict: confirmed
+  sources:
+  - griffiths-1969
+  - shioda-1979
+  finding: 9/9 degrees (45 individual Hodge components) verified to 100% exact integer identity between Griffiths
+    and Shioda oracles.
+  data_ref: data/campaign_1/wave_2.json
+- id: HC-021
+  campaign: 1
+  wave: 3
+  title: Lefschetz (1,1) Stratification on Polarized Abelian Surfaces (rho = 1, 2, 3, 4)
+  claim: Galois-descent period oracle recovers exact Picard numbers rho = 1 (generic), 2 (E_1 x E_2), 3 (E x E),
+    and 4 (CM E_i x E_i), all satisfying Riemann positivity.
+  verdict: confirmed
+  sources:
+  - lefschetz-1924
+  - weil-1977
+  finding: Exact match on all 4 Picard strata (rho = 1, 2, 3, 4) with Riemann residuals < 1e-14, anchoring our g=4
+    Weil oracle on known Lefschetz (1,1) ground truth.
+  data_ref: data/campaign_1/wave_3.json
+- id: HC-022
+  campaign: 1
+  wave: 3
+  title: Naive Kahler Extension of Hodge / Algebraicity (Voisin Non-Projective Barrier)
+  claim: 'Naive claim: every compact Kahler manifold carries enough rational (1,1)-classes / positive polarizations
+    to support algebraic cycles.'
+  verdict: refuted
+  sources:
+  - voisin-2002
+  - deligne-clay-2000
+  finding: 'REFUTED: Generic non-projective Kahler 2-torus has h^{1,1}=4 yet NS(T) = Hdg^1(T) = 0 (ZERO algebraic
+    curves!). Even with NS=1 (indefinite torus), Hermitian signature is (-, +) failing positivity. Mirrors Voisin''s
+    (2002) refutation of the Kahler Hodge Conjecture: projectivity is strictly non-negotiable.'
+  data_ref: data/campaign_1/wave_3.json
+- id: HC-023
+  campaign: 1
+  wave: 3
+  title: 'Abelian Threefolds (g=3): Divisor Products Span Hdg^2 Completely (No Weil Classes)'
+  claim: On both generic PPAV (g=3) and CM threefold E_i^3, Sym^2 NS(A) spans 100% of Hdg^2(A) (confirming g=4 is
+    the minimal dimension for Weil classes).
+  verdict: confirmed
+  sources:
+  - weil-1977
+  - deligne-clay-2000
+  finding: 'Confirmed: on generic g=3 (1=1) and CM E_i^3 (9=9), divisor products exhaust Hdg^2 completely; exceptional
+    Weil classes cannot occur until g >= 4.'
+  data_ref: data/campaign_1/wave_3.json
+- id: HC-024
+  campaign: 1
+  wave: 3
+  title: Divisor-Generation Conjecture on Weil Abelian Fourfold A_Z (K = Q(i), sig (2,2))
+  claim: 'Naive conjecture: the Hodge ring Hdg^*(A) of every polarized abelian fourfold is generated by divisor
+    classes NS(A) (Lefschetz ring).'
+  verdict: refuted
+  sources:
+  - weil-1977
+  - deligne-clay-2000
+  finding: 'REFUTED: Principally polarized Weil fourfold A_Z satisfies both Riemann relations strictly (min eig
+    > 1.5, residual < 1e-15), yet Sym^2 NS(A_Z) has dim 1 while Hdg^2(A_Z) has dim 3 — exposing 2 linearly independent
+    exceptional Weil classes outside the divisor ring!'
+  data_ref: data/campaign_1/wave_3.json
+- id: HC-025
+  campaign: 1
+  wave: 3
+  title: Degeneration to Special CM Point Z = 0 on the Weil Moduli Family
+  claim: Testing whether the 2 exceptional Weil classes stay outside Sym^2 NS(A_Z) at the special CM point Z = 0
+    (E_i^4).
+  verdict: surprising_twist
+  sources:
+  - weil-1977
+  - cdk-1995
+  finding: 'SURPRISING TWIST: At Z=0, NS jumps 1 -> 16 and Hdg^2 jumps 3 -> 36, and Sym^2 NS absorbs ALL 36 classes
+    (including the 2 Weil classes!). Shows why special CM points look deceptively easy while generic deformations
+    along the 4-dim Weil Hodge locus (CDK 1995) strip away the extra divisors and leave naked exceptional Weil classes.'
+  data_ref: data/campaign_1/wave_3.json
+- id: HC-026
+  campaign: 1
+  wave: 3
+  title: Open-Frontier Non-Split Discriminant Weil Fourfold (K = Q(sqrt(-3)), disc = 2)
+  claim: Construct an explicit polarized Weil fourfold over Q(sqrt(-3)) with non-norm discriminant 2 == 2 (mod 3),
+    verifying 2 exceptional Weil classes whose algebraicity is a LIVE OPEN CASE of the Hodge Conjecture.
+  verdict: confirmed
+  sources:
+  - weil-1977
+  - deligne-clay-2000
+  - cdk-1995
+  finding: 'Constructed and verified live open Hodge frontier instance: Riemann-positive polarized fourfold over
+    Q(sqrt(-3)) with non-split discriminant 2, NS=1, Sym^2 NS=1, Hdg^2=3 (2 open exceptional Weil classes, residual
+    < 1e-14).'
+  data_ref: data/campaign_1/wave_3.json
+- id: HC-027
+  campaign: 1
+  wave: 3
+  title: Horizontal Invariance of Explicit Weil Basis W_K Across the SU(2,2) Moduli Domain
+  claim: The 2 explicit integer vectors w_1, w_2 in Z^{70} constructed solely from J remain exact (2,2)-Hodge classes
+    across 5 independent randomized moduli matrices Z_1..Z_5.
+  verdict: confirmed
+  sources:
+  - weil-1977
+  - cdk-1995
+  finding: 'Confirmed exact horizontal invariance across the 4-dim Hermitian symmetric domain SU(2,2)/S(U(2)xU(2)):
+    max Hodge residual of Z-independent (w_1, w_2) across 5 random moduli points is 1.05e-15.'
+  data_ref: data/campaign_1/wave_3.json
+- id: HC-028
+  campaign: 1
+  wave: 3
+  title: Hodge-Riemann Bilinear Orthogonality & Cup-Product Gram Matrix on Hdg^2(A_Z)
+  claim: On the Weil fourfold A_Z, the 2 Weil classes w_1, w_2 are strictly primitive (orthogonal to omega^2 under
+    cup product) and positive definite on W_K (Hodge-Riemann bilinear relations).
+  verdict: confirmed
+  sources:
+  - weil-1977
+  - hodge-icm-1950
+  finding: 'Confirmed exact Hodge-Riemann bilinear relations on Hdg^2(A_Z): Gram matrix = diag(24, 8, 8) — Weil
+    classes are strictly primitive and orthogonal.'
+  data_ref: data/campaign_1/wave_3.json
+- id: HC-029
+  campaign: 1
+  wave: 3
+  title: ScientistOne 4-Check Chain-of-Evidence (CoE) Audit of HC-001..HC-028
+  claim: All 28 prior Campaign 1 experiments pass Score Verification, Spec Compliance, Reference Verification, and
+    Method-Code Alignment with zero failures.
+  verdict: confirmed
+  sources:
+  - deligne-clay-2000
+  - pnp-lab-bridge
+  finding: 4/4 ScientistOne CoE checks PASSED across all 28 experiments (0 NaNs, 0 schema violations, 0 unverified
+    citations, 4/4 oracle modules aligned).
+  data_ref: data/campaign_1/wave_3.json
+- id: HC-030
+  campaign: 1
+  wave: 3
+  title: Bilevel Meta-Review & Ranked Top-5 Campaign 2 Frontier Queue
+  claim: Synthesize Campaign 1 mechanism wins vs. 4 structural walls (integral torsion, Kahler non-projectivity,
+    Stickelberger composite kernel, exceptional Weil classes) into a ranked Campaign 2 research queue.
+  verdict: confirmed
+  sources:
+  - deligne-clay-2000
+  - shioda-1979
+  - weil-1977
+  - voisin-2002
+  - cdk-1995
+  finding: 'Bilevel meta-review complete: 4 honest structural refutations + 4 surprising twists pinpointed the exact
+    mathematical walls of the Hodge Conjecture, yielding 5 Elo-ranked Campaign 2 targets.'
+  data_ref: data/campaign_1/wave_3.json

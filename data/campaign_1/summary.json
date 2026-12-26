@@ -1,0 +1,28 @@
+{
+  "campaign": "Campaign 1 \u2014 Hodge Conjecture Research OS",
+  "date": "2026-12-26",
+  "total_experiments": 30,
+  "runtime_sec": 3.076,
+  "verdict_counts": {
+    "confirmed": 22,
+    "surprising_twist": 4,
+    "refuted": 4
+  },
+  "wave_counts": {
+    "wave_1": 10,
+    "wave_2": 10,
+    "wave_3": 10
+  },
+  "refuted_ids": [
+    "HC-007",
+    "HC-013",
+    "HC-022",
+    "HC-024"
+  ],
+  "surprising_twist_ids": [
+    "HC-009",
+    "HC-015",
+    "HC-019",
+    "HC-025"
+  ]
+}

@@ -1,0 +1,103 @@
+# Immutable Raw Sources Manifest (Layer 1 of the LLM Wiki — `hodge-lab`)
+# APPEND-ONLY: Agents READ entries listed here and NEVER modify or delete existing entries.
+
+sources:
+  - id: deligne-clay-2000
+    title: "The Hodge Conjecture (Official Clay Mathematics Institute Millennium Problem Description)"
+    author: "Pierre Deligne"
+    kind: external_reference
+    venue: "Clay Mathematics Institute Millennium Prize Problems"
+    url: "https://www.claymath.org/wp-content/uploads/2022/06/hodge.pdf"
+    published: "2000"
+    ingested_on: "2026-12-26"
+    status: ingested
+
+  - id: hodge-icm-1950
+    title: "The Topological Invariants of Algebraic Varieties"
+    author: "W. V. D. Hodge"
+    kind: external_reference
+    venue: "Proceedings of the International Congress of Mathematicians (Cambridge, MA), Vol. 1, pp. 182-192"
+    published: "1950"
+    ingested_on: "2026-12-26"
+    status: ingested
+
+  - id: lefschetz-1924
+    title: "L'Analysis situs et la géométrie algébrique (Lefschetz (1,1) Theorem)"
+    author: "Solomon Lefschetz"
+    kind: external_reference
+    venue: "Gauthier-Villars, Paris"
+    published: "1924"
+    ingested_on: "2026-12-26"
+    status: ingested
+
+  - id: atiyah-hirzebruch-1962
+    title: "Analytic Cycles on Complex Manifolds (Integral Hodge Torsion Counterexample)"
+    author: "Michael F. Atiyah, Friedrich Hirzebruch"
+    kind: external_reference
+    venue: "Topology 1(1), pp. 25-45"
+    published: "1962"
+    ingested_on: "2026-12-26"
+    status: ingested
+
+  - id: griffiths-1969
+    title: "On the Periods of Certain Rational Integrals: I, II (Jacobian Ring & Hodge Filtration)"
+    author: "Phillip A. Griffiths"
+    kind: external_reference
+    venue: "Annals of Mathematics 90(3), pp. 460-541"
+    published: "1969"
+    ingested_on: "2026-12-26"
+    status: ingested
+
+  - id: shioda-1979
+    title: "The Hodge Conjecture for Fermat Varieties"
+    author: "Tetsuji Shioda"
+    kind: external_reference
+    venue: "Mathematische Annalen 245, pp. 175-184"
+    published: "1979"
+    ingested_on: "2026-12-26"
+    status: ingested
+
+  - id: weil-1977
+    title: "Abelian Varieties and the Hodge Ring"
+    author: "André Weil"
+    kind: external_reference
+    venue: "Collected Papers, Vol. III, pp. 421-429"
+    published: "1977"
+    ingested_on: "2026-12-26"
+    status: ingested
+
+  - id: voisin-2002
+    title: "A Counterexample to the Hodge Conjecture Extended to Kähler Varieties"
+    author: "Claire Voisin"
+    kind: external_reference
+    venue: "International Mathematics Research Notices (IMRN) 2002(20), pp. 1057-1075"
+    published: "2002"
+    ingested_on: "2026-12-26"
+    status: ingested
+
+  - id: cdk-1995
+    title: "On the Locus of Hodge Classes"
+    author: "Eduardo Cattani, Pierre Deligne, Aroldo Kaplan"
+    kind: external_reference
+    venue: "Journal of the American Mathematical Society 8(2), pp. 483-506"
+    published: "1995"
+    ingested_on: "2026-12-26"
+    status: ingested
+
+  - id: pnp-lab-bridge
+    title: "pnp-lab — P vs. NP Research OS (Spectral, Polytope & Algebraic Complexity Bridges)"
+    author: "Obliviour Millennium Research Lab"
+    kind: external_reference
+    url: "https://github.com/Obliviour/pnp"
+    published: "2026"
+    ingested_on: "2026-12-26"
+    status: ingested
+
+  - id: yang-mills-lab-bridge
+    title: "yang-mills-lab — Yang-Mills Mass Gap Research OS (Hodge-de Rham & Gauge Cohomology Bridges)"
+    author: "Obliviour Millennium Research Lab"
+    kind: external_reference
+    url: "https://github.com/Obliviour/yang-mills-lab"
+    published: "2026"
+    ingested_on: "2026-12-26"
+    status: ingested

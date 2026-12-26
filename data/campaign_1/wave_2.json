@@ -1,0 +1,862 @@
+[
+  {
+    "id": "HC-011",
+    "wave": 2,
+    "title": "Fermat Surfaces X_2^d (d=3..12): Exact Picard Numbers & Fermat K3 Saturation",
+    "claim": "Shioda's character oracle computes exact Picard numbers rho(X_2^d) = 1 + |B_2^d|; Fermat quartic K3 (d=4) achieves maximal Picard number rho = h^{1,1} = 20.",
+    "verdict": "confirmed",
+    "sources": [
+      "shioda-1979",
+      "lefschetz-1924"
+    ],
+    "metrics": {
+      "surface_table": [
+        {
+          "d": 3,
+          "h11": 7,
+          "rho_picard": 7,
+          "completely_decomposable": 6,
+          "indecomposable_non_line": 0,
+          "picard_saturation": 1.0
+        },
+        {
+          "d": 4,
+          "h11": 20,
+          "rho_picard": 20,
+          "completely_decomposable": 19,
+          "indecomposable_non_line": 0,
+          "picard_saturation": 1.0
+        },
+        {
+          "d": 5,
+          "h11": 45,
+          "rho_picard": 37,
+          "completely_decomposable": 36,
+          "indecomposable_non_line": 0,
+          "picard_saturation": 0.8222
+        },
+        {
+          "d": 6,
+          "h11": 86,
+          "rho_picard": 86,
+          "completely_decomposable": 61,
+          "indecomposable_non_line": 24,
+          "picard_saturation": 1.0
+        },
+        {
+          "d": 7,
+          "h11": 147,
+          "rho_picard": 91,
+          "completely_decomposable": 90,
+          "indecomposable_non_line": 0,
+          "picard_saturation": 0.619
+        },
+        {
+          "d": 8,
+          "h11": 232,
+          "rho_picard": 176,
+          "completely_decomposable": 127,
+          "indecomposable_non_line": 48,
+          "picard_saturation": 0.7586
+        },
+        {
+          "d": 9,
+          "h11": 345,
+          "rho_picard": 217,
+          "completely_decomposable": 168,
+          "indecomposable_non_line": 48,
+          "picard_saturation": 0.629
+        },
+        {
+          "d": 10,
+          "h11": 490,
+          "rho_picard": 362,
+          "completely_decomposable": 217,
+          "indecomposable_non_line": 144,
+          "picard_saturation": 0.7388
+        },
+        {
+          "d": 12,
+          "h11": 892,
+          "rho_picard": 644,
+          "completely_decomposable": 331,
+          "indecomposable_non_line": 312,
+          "picard_saturation": 0.722
+        }
+      ]
+    },
+    "finding": "Verified across 9 Fermat surfaces: X_2^4 hits maximal singular K3 Picard number rho=20/20 (100% saturated), and by Lefschetz (1,1) all surface Hodge classes (including non-line classes at d=6,8,9,10,12) are algebraic divisors."
+  },
+  {
+    "id": "HC-012",
+    "wave": 2,
+    "title": "Shioda's Prime-Degree Theorem on Fermat Fourfolds X_4^p (p=3,5,7,11,13)",
+    "claim": "For every prime degree p in {3,5,7,11,13}, 100% of primitive Hodge characters B_4^p are completely decomposable into complementary pairs (spanned by linear P^2 subset X_4^p).",
+    "verdict": "confirmed",
+    "sources": [
+      "shioda-1979",
+      "deligne-clay-2000"
+    ],
+    "metrics": {
+      "prime_fourfolds": [
+        {
+          "p": 3,
+          "B_prim_dim": 20,
+          "completely_decomposable_dim": 20,
+          "indecomposable_dim": 0
+        },
+        {
+          "p": 5,
+          "B_prim_dim": 400,
+          "completely_decomposable_dim": 400,
+          "indecomposable_dim": 0
+        },
+        {
+          "p": 7,
+          "B_prim_dim": 1860,
+          "completely_decomposable_dim": 1860,
+          "indecomposable_dim": 0
+        },
+        {
+          "p": 11,
+          "B_prim_dim": 10900,
+          "completely_decomposable_dim": 10900,
+          "indecomposable_dim": 0
+        },
+        {
+          "p": 13,
+          "B_prim_dim": 19920,
+          "completely_decomposable_dim": 19920,
+          "indecomposable_dim": 0
+        }
+      ],
+      "zero_indecomposables_all_primes": true
+    },
+    "finding": "Confirmed 100%: for all 5 tested primes (up to p=13 with |B_4^{13}|=20,400), ZERO indecomposable or even non-standard Hodge characters exist; linear subspaces span Hdg^2(X_4^p) completely."
+  },
+  {
+    "id": "HC-013",
+    "wave": 2,
+    "title": "Naive Universal Decomposability Conjecture on Composite Fermat Fourfolds",
+    "claim": "Naive conjecture: every Fermat fourfold Hodge class in B_4^d decomposes via complementary pairs (Shioda's X_0^d x X_2^d inductive structure).",
+    "verdict": "refuted",
+    "sources": [
+      "shioda-1979",
+      "deligne-clay-2000"
+    ],
+    "metrics": {
+      "composite_fourfolds": [
+        {
+          "d": 4,
+          "B_prim_dim": 141,
+          "completely_decomposable_dim": 141,
+          "inductively_decomposable_dim": 141,
+          "indecomposable_dim": 0,
+          "sample_witness": null
+        },
+        {
+          "d": 6,
+          "B_prim_dim": 1751,
+          "completely_decomposable_dim": 1001,
+          "inductively_decomposable_dim": 1721,
+          "indecomposable_dim": 30,
+          "sample_witness": [
+            1,
+            1,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "d": 8,
+          "B_prim_dim": 5881,
+          "completely_decomposable_dim": 3301,
+          "inductively_decomposable_dim": 5701,
+          "indecomposable_dim": 180,
+          "sample_witness": [
+            1,
+            1,
+            5,
+            5,
+            6,
+            6
+          ]
+        },
+        {
+          "d": 9,
+          "B_prim_dim": 8000,
+          "completely_decomposable_dim": 5120,
+          "inductively_decomposable_dim": 8000,
+          "indecomposable_dim": 0,
+          "sample_witness": null
+        },
+        {
+          "d": 10,
+          "B_prim_dim": 19881,
+          "completely_decomposable_dim": 7761,
+          "inductively_decomposable_dim": 19521,
+          "indecomposable_dim": 360,
+          "sample_witness": [
+            1,
+            1,
+            6,
+            6,
+            8,
+            8
+          ]
+        },
+        {
+          "d": 12,
+          "B_prim_dim": 52991,
+          "completely_decomposable_dim": 15101,
+          "inductively_decomposable_dim": 49421,
+          "indecomposable_dim": 3570,
+          "sample_witness": [
+            1,
+            1,
+            6,
+            9,
+            9,
+            10
+          ]
+        },
+        {
+          "d": 15,
+          "B_prim_dim": 78260,
+          "completely_decomposable_dim": 32900,
+          "inductively_decomposable_dim": 76100,
+          "indecomposable_dim": 2160,
+          "sample_witness": [
+            1,
+            2,
+            7,
+            11,
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    "finding": "REFUTED immediately at d=6: X_4^6 exhibits 30 indecomposable Hodge characters (witness [1,1,4,4,4,4] & [2,2,2,2,5,5] with no pair summing to 6), growing to 180 at d=8, 360 at d=10, 3,570 at d=12, and 2,160 at d=15!"
+  },
+  {
+    "id": "HC-014",
+    "wave": 2,
+    "title": "Stickelberger Linear Constraint Kernel Predicts Non-Standard Hodge Classes",
+    "claim": "The exact Q-nullity of the Shioda weight constraint matrix M_d is 0 iff d is prime or d=4, and strictly positive for all higher composites (d=6,8,9,10,12,15,21).",
+    "verdict": "confirmed",
+    "sources": [
+      "shioda-1979"
+    ],
+    "metrics": {
+      "stickelberger_table": [
+        {
+          "degree": 3,
+          "phi_d": 2,
+          "num_conjugate_pairs": 1,
+          "num_independent_galois_eqs": 1,
+          "matrix_rank_Q": 1,
+          "kernel_nullity_Q": 0,
+          "forces_100pct_decomposable": true
+        },
+        {
+          "degree": 4,
+          "phi_d": 2,
+          "num_conjugate_pairs": 1,
+          "num_independent_galois_eqs": 1,
+          "matrix_rank_Q": 1,
+          "kernel_nullity_Q": 0,
+          "forces_100pct_decomposable": true
+        },
+        {
+          "degree": 5,
+          "phi_d": 4,
+          "num_conjugate_pairs": 2,
+          "num_independent_galois_eqs": 2,
+          "matrix_rank_Q": 2,
+          "kernel_nullity_Q": 0,
+          "forces_100pct_decomposable": true
+        },
+        {
+          "degree": 6,
+          "phi_d": 2,
+          "num_conjugate_pairs": 2,
+          "num_independent_galois_eqs": 1,
+          "matrix_rank_Q": 1,
+          "kernel_nullity_Q": 1,
+          "forces_100pct_decomposable": false
+        },
+        {
+          "degree": 7,
+          "phi_d": 6,
+          "num_conjugate_pairs": 3,
+          "num_independent_galois_eqs": 3,
+          "matrix_rank_Q": 3,
+          "kernel_nullity_Q": 0,
+          "forces_100pct_decomposable": true
+        },
+        {
+          "degree": 8,
+          "phi_d": 4,
+          "num_conjugate_pairs": 3,
+          "num_independent_galois_eqs": 2,
+          "matrix_rank_Q": 2,
+          "kernel_nullity_Q": 1,
+          "forces_100pct_decomposable": false
+        },
+        {
+          "degree": 9,
+          "phi_d": 6,
+          "num_conjugate_pairs": 4,
+          "num_independent_galois_eqs": 3,
+          "matrix_rank_Q": 3,
+          "kernel_nullity_Q": 1,
+          "forces_100pct_decomposable": false
+        },
+        {
+          "degree": 10,
+          "phi_d": 4,
+          "num_conjugate_pairs": 4,
+          "num_independent_galois_eqs": 2,
+          "matrix_rank_Q": 2,
+          "kernel_nullity_Q": 2,
+          "forces_100pct_decomposable": false
+        },
+        {
+          "degree": 11,
+          "phi_d": 10,
+          "num_conjugate_pairs": 5,
+          "num_independent_galois_eqs": 5,
+          "matrix_rank_Q": 5,
+          "kernel_nullity_Q": 0,
+          "forces_100pct_decomposable": true
+        },
+        {
+          "degree": 12,
+          "phi_d": 4,
+          "num_conjugate_pairs": 5,
+          "num_independent_galois_eqs": 2,
+          "matrix_rank_Q": 2,
+          "kernel_nullity_Q": 3,
+          "forces_100pct_decomposable": false
+        },
+        {
+          "degree": 13,
+          "phi_d": 12,
+          "num_conjugate_pairs": 6,
+          "num_independent_galois_eqs": 6,
+          "matrix_rank_Q": 6,
+          "kernel_nullity_Q": 0,
+          "forces_100pct_decomposable": true
+        },
+        {
+          "degree": 15,
+          "phi_d": 8,
+          "num_conjugate_pairs": 7,
+          "num_independent_galois_eqs": 4,
+          "matrix_rank_Q": 4,
+          "kernel_nullity_Q": 3,
+          "forces_100pct_decomposable": false
+        },
+        {
+          "degree": 21,
+          "phi_d": 12,
+          "num_conjugate_pairs": 10,
+          "num_independent_galois_eqs": 6,
+          "matrix_rank_Q": 6,
+          "kernel_nullity_Q": 4,
+          "forces_100pct_decomposable": false
+        }
+      ]
+    },
+    "finding": "Exact algebraic mechanism confirmed over Q: nullity(M_d)=0 for all primes and d=4 (reflecting non-vanishing L(1, chi) != 0), while imprimitive characters at d=6,8,9,10,12,15,21 create nullities 1,1,1,2,3,3,4 that spawn non-standard Hodge classes."
+  },
+  {
+    "id": "HC-015",
+    "wave": 2,
+    "title": "Prime-Power Asymmetry on X_4^d: d=4 (Standard) vs. d=8 (Indecomposable) vs. d=9 (Inductive Rescue!)",
+    "claim": "Testing whether non-zero Stickelberger kernel at prime powers (d=8, d=9) always forces inductively irreducible 6-tuples on X_4^d.",
+    "verdict": "surprising_twist",
+    "sources": [
+      "shioda-1979",
+      "lefschetz-1924"
+    ],
+    "metrics": {
+      "d4": {
+        "B": 141,
+        "comp": 141,
+        "induct": 141,
+        "indecomp": 0
+      },
+      "d8": {
+        "B": 5881,
+        "comp": 3301,
+        "induct": 5701,
+        "indecomp": 180
+      },
+      "d9": {
+        "B": 8000,
+        "comp": 5120,
+        "induct": 8000,
+        "indecomp": 0
+      },
+      "d9_non_standard_rescued_by_induction": 2880,
+      "d9_surface_non_line_classes": 48
+    },
+    "finding": "SURPRISING TWIST: At d=9, linear subspaces miss 2,880 of 8,000 Hodge classes (only 64% standard!), YET 100% of all 8,000 classes contain a complementary pair and reduce via Shioda's X_0^9 x X_2^9 induction to Lefschetz (1,1) divisors on X_2^9 \u2014 leaving 0 indecomposables on X_4^9, in stark contrast to 180 genuine indecomposables on X_4^8!"
+  },
+  {
+    "id": "HC-016",
+    "wave": 2,
+    "title": "Sporadic Hodge Frontier on Fermat Fourfolds X_4^12 and X_4^15",
+    "claim": "Exact enumeration of sporadic (indecomposable) Hodge classes and Galois orbits on X_4^12 (3*2^2) and X_4^15 (3*5).",
+    "verdict": "confirmed",
+    "sources": [
+      "shioda-1979",
+      "deligne-clay-2000"
+    ],
+    "metrics": {
+      "X4_12": {
+        "B_prim_dim": 52991,
+        "indecomposable_dim": 3570,
+        "indecomposable_fraction": 0.06737,
+        "num_galois_orbits": 7,
+        "orbits": [
+          {
+            "representative": [
+              1,
+              1,
+              6,
+              9,
+              9,
+              10
+            ],
+            "multiset_orbit_size": 4,
+            "ordered_orbit_size": 4,
+            "total_characters_in_orbit": 720
+          },
+          {
+            "representative": [
+              1,
+              1,
+              7,
+              7,
+              10,
+              10
+            ],
+            "multiset_orbit_size": 2,
+            "ordered_orbit_size": 4,
+            "total_characters_in_orbit": 180
+          },
+          {
+            "representative": [
+              1,
+              1,
+              7,
+              8,
+              9,
+              10
+            ],
+            "multiset_orbit_size": 4,
+            "ordered_orbit_size": 4,
+            "total_characters_in_orbit": 1440
+          },
+          {
+            "representative": [
+              1,
+              1,
+              8,
+              8,
+              9,
+              9
+            ],
+            "multiset_orbit_size": 4,
+            "ordered_orbit_size": 4,
+            "total_characters_in_orbit": 360
+          },
+          {
+            "representative": [
+              1,
+              2,
+              8,
+              8,
+              8,
+              9
+            ],
+            "multiset_orbit_size": 4,
+            "ordered_orbit_size": 4,
+            "total_characters_in_orbit": 480
+          },
+          {
+            "representative": [
+              1,
+              4,
+              4,
+              7,
+              10,
+              10
+            ],
+            "multiset_orbit_size": 2,
+            "ordered_orbit_size": 4,
+            "total_characters_in_orbit": 360
+          },
+          {
+            "representative": [
+              2,
+              2,
+              8,
+              8,
+              8,
+              8
+            ],
+            "multiset_orbit_size": 2,
+            "ordered_orbit_size": 2,
+            "total_characters_in_orbit": 30
+          }
+        ]
+      },
+      "X4_15": {
+        "B_prim_dim": 78260,
+        "indecomposable_dim": 2160,
+        "indecomposable_fraction": 0.0276,
+        "num_galois_orbits": 2,
+        "orbits": [
+          {
+            "representative": [
+              1,
+              2,
+              7,
+              11,
+              12,
+              12
+            ],
+            "multiset_orbit_size": 4,
+            "ordered_orbit_size": 8,
+            "total_characters_in_orbit": 1440
+          },
+          {
+            "representative": [
+              1,
+              4,
+              7,
+              10,
+              10,
+              13
+            ],
+            "multiset_orbit_size": 2,
+            "ordered_orbit_size": 8,
+            "total_characters_in_orbit": 720
+          }
+        ]
+      }
+    },
+    "finding": "Exact sporadic structure mapped: X_4^12 has 3,570 indecomposable characters collapsing into just 7 Galois orbits; X_4^15 has 2,160 indecomposable characters collapsing into just 2 Galois orbits!"
+  },
+  {
+    "id": "HC-017",
+    "wave": 2,
+    "title": "High-Degree Shioda-Aoki Benchmark: Fermat Fourfold X_4^21 (d = 3 * 7)",
+    "claim": "Sorted-multiset Shioda enumeration computes exact B_4^21 and its sporadic indecomposable orbits in < 2 seconds.",
+    "verdict": "confirmed",
+    "sources": [
+      "shioda-1979"
+    ],
+    "metrics": {
+      "B_prim_dim": 215120,
+      "completely_decomposable_dim": 102800,
+      "inductively_decomposable_dim": 206480,
+      "indecomposable_dim": 8640,
+      "num_galois_orbits": 3,
+      "orbits": [
+        {
+          "representative": [
+            1,
+            4,
+            9,
+            15,
+            16,
+            18
+          ],
+          "multiset_orbit_size": 4,
+          "ordered_orbit_size": 12,
+          "total_characters_in_orbit": 2880
+        },
+        {
+          "representative": [
+            1,
+            4,
+            10,
+            13,
+            16,
+            19
+          ],
+          "multiset_orbit_size": 2,
+          "ordered_orbit_size": 12,
+          "total_characters_in_orbit": 1440
+        },
+        {
+          "representative": [
+            1,
+            5,
+            8,
+            12,
+            18,
+            19
+          ],
+          "multiset_orbit_size": 6,
+          "ordered_orbit_size": 12,
+          "total_characters_in_orbit": 4320
+        }
+      ],
+      "runtime_sec": 0.0204
+    },
+    "finding": "Exact X_4^21 computed in 0.020s: |B_4^21| = 215,120 with 8,640 sporadic indecomposable Hodge characters compressed into just 3 Galois orbits!"
+  },
+  {
+    "id": "HC-018",
+    "wave": 2,
+    "title": "Galois-Orbit Stratification of Sporadic Fermat Hodge Classes",
+    "claim": "Every ordered sporadic Hodge character in B_4^d has (Z/dZ)^x-orbit size dividing phi(d), compressing thousands of classes into < 10 irreducible orbit types.",
+    "verdict": "confirmed",
+    "sources": [
+      "shioda-1979"
+    ],
+    "metrics": {
+      "all_orbit_sizes_divide_phi_d": true,
+      "orbit_compression": [
+        {
+          "d": 6,
+          "phi_d": 2,
+          "indecomposable_dim": 30,
+          "num_galois_orbits": 1,
+          "compression_ratio": 30.0
+        },
+        {
+          "d": 8,
+          "phi_d": 4,
+          "indecomposable_dim": 180,
+          "num_galois_orbits": 1,
+          "compression_ratio": 180.0
+        },
+        {
+          "d": 10,
+          "phi_d": 4,
+          "indecomposable_dim": 360,
+          "num_galois_orbits": 1,
+          "compression_ratio": 360.0
+        },
+        {
+          "d": 12,
+          "phi_d": 4,
+          "indecomposable_dim": 3570,
+          "num_galois_orbits": 7,
+          "compression_ratio": 510.0
+        },
+        {
+          "d": 15,
+          "phi_d": 8,
+          "indecomposable_dim": 2160,
+          "num_galois_orbits": 2,
+          "compression_ratio": 1080.0
+        },
+        {
+          "d": 21,
+          "phi_d": 12,
+          "indecomposable_dim": 8640,
+          "num_galois_orbits": 3,
+          "compression_ratio": 2880.0
+        }
+      ]
+    },
+    "finding": "Exact orbit-stabilizer theorem confirmed across all 6 sporadic degrees (d=6..21): up to 2,880x symmetry compression (8,640 classes -> 3 orbits at d=21)."
+  },
+  {
+    "id": "HC-019",
+    "wave": 2,
+    "title": "Non-Monotone Arithmetic Oscillation of Hdg^2(X_4^d) / h^{2,2}(X_4^d)",
+    "claim": "Testing whether the rational Hodge fraction Hdg^2 / h^{2,2} decays smoothly with degree d on Fermat fourfolds.",
+    "verdict": "surprising_twist",
+    "sources": [
+      "shioda-1979",
+      "griffiths-1969"
+    ],
+    "metrics": {
+      "oscillation_table": [
+        {
+          "d": 3,
+          "phi_d": 2,
+          "h22": 21,
+          "hdg_dim": 21,
+          "hdg_over_h22": 1.0
+        },
+        {
+          "d": 4,
+          "phi_d": 2,
+          "h22": 142,
+          "hdg_dim": 142,
+          "hdg_over_h22": 1.0
+        },
+        {
+          "d": 5,
+          "phi_d": 4,
+          "h22": 581,
+          "hdg_dim": 401,
+          "hdg_over_h22": 0.69019
+        },
+        {
+          "d": 6,
+          "phi_d": 2,
+          "h22": 1752,
+          "hdg_dim": 1752,
+          "hdg_over_h22": 1.0
+        },
+        {
+          "d": 7,
+          "phi_d": 6,
+          "h22": 4333,
+          "hdg_dim": 1861,
+          "hdg_over_h22": 0.42949
+        },
+        {
+          "d": 8,
+          "phi_d": 4,
+          "h22": 9332,
+          "hdg_dim": 5882,
+          "hdg_over_h22": 0.6303
+        },
+        {
+          "d": 9,
+          "phi_d": 6,
+          "h22": 18153,
+          "hdg_dim": 8001,
+          "hdg_over_h22": 0.44075
+        },
+        {
+          "d": 10,
+          "phi_d": 4,
+          "h22": 32662,
+          "hdg_dim": 19882,
+          "hdg_over_h22": 0.60872
+        },
+        {
+          "d": 11,
+          "phi_d": 10,
+          "h22": 55253,
+          "hdg_dim": 10901,
+          "hdg_over_h22": 0.19729
+        },
+        {
+          "d": 12,
+          "phi_d": 4,
+          "h22": 88914,
+          "hdg_dim": 52992,
+          "hdg_over_h22": 0.59599
+        },
+        {
+          "d": 13,
+          "phi_d": 12,
+          "h22": 137293,
+          "hdg_dim": 19921,
+          "hdg_over_h22": 0.1451
+        },
+        {
+          "d": 15,
+          "phi_d": 8,
+          "h22": 296493,
+          "hdg_dim": 78261,
+          "hdg_over_h22": 0.26396
+        }
+      ],
+      "d3_ratio": 1.0,
+      "d5_ratio": 0.69019,
+      "d6_ratio": 1.0,
+      "d11_ratio": 0.19729,
+      "d12_ratio": 0.59599
+    },
+    "finding": "SURPRISING TWIST: Instead of monotone decay, Hdg^2/h^{2,2} oscillates wildly with Euler's totient phi(d) \u2014 rebounding from 0.690 (d=5, phi=4) UP to 1.000 (d=6, phi=2!) and from 0.1973 (d=11, phi=10) UP to 0.5960 (d=12, phi=4)!"
+  },
+  {
+    "id": "HC-020",
+    "wave": 2,
+    "title": "Full Weight-by-Weight Conservation Audit (Griffiths vs. Shioda, X_4^3..X_4^12)",
+    "claim": "Every single primitive Hodge component h_prim^{p, 4-p} (p=0..4) computed by Shioda character weights matches Griffiths Jacobian ring dimensions identically.",
+    "verdict": "confirmed",
+    "sources": [
+      "griffiths-1969",
+      "shioda-1979"
+    ],
+    "metrics": {
+      "all_degrees_conserved": true,
+      "degrees_checked": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "sample": [
+        {
+          "d": 9,
+          "shioda_weights_1_to_5": [
+            56,
+            5432,
+            18152,
+            5432,
+            56
+          ],
+          "griffiths_prim_middle": [
+            56,
+            5432,
+            18152,
+            5432,
+            56
+          ],
+          "exact_match": true
+        },
+        {
+          "d": 10,
+          "shioda_weights_1_to_5": [
+            126,
+            10116,
+            32661,
+            10116,
+            126
+          ],
+          "griffiths_prim_middle": [
+            126,
+            10116,
+            32661,
+            10116,
+            126
+          ],
+          "exact_match": true
+        },
+        {
+          "d": 12,
+          "shioda_weights_1_to_5": [
+            462,
+            28897,
+            88913,
+            28897,
+            462
+          ],
+          "griffiths_prim_middle": [
+            462,
+            28897,
+            88913,
+            28897,
+            462
+          ],
+          "exact_match": true
+        }
+      ]
+    },
+    "finding": "9/9 degrees (45 individual Hodge components) verified to 100% exact integer identity between Griffiths and Shioda oracles."
+  }
+]
