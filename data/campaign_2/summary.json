@@ -1,0 +1,29 @@
+{
+  "campaign": "Campaign 2 \u2014 Post-Dec-2026 CM vs. Non-CM Weil, Aoki-Shioda, Hassett, Kum^n & 4D Hodge Star",
+  "date": "2026-12-28",
+  "total_experiments": 30,
+  "runtime_sec": 14.352,
+  "verdict_counts": {
+    "confirmed": 21,
+    "surprising_twist": 5,
+    "refuted": 4
+  },
+  "wave_counts": {
+    "wave_4": 10,
+    "wave_5": 10,
+    "wave_6": 10
+  },
+  "refuted_ids": [
+    "HC-033",
+    "HC-042",
+    "HC-048",
+    "HC-053"
+  ],
+  "surprising_twist_ids": [
+    "HC-035",
+    "HC-039",
+    "HC-044",
+    "HC-049",
+    "HC-052"
+  ]
+}

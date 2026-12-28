@@ -1,0 +1,878 @@
+[
+  {
+    "id": "HC-041",
+    "wave": 5,
+    "title": "Exact Aoki-Shioda Orbit Decomposition of Fermat Fourfold X_4^12 (7 Orbits, 3,570 Classes)",
+    "claim": "All 7 indecomposable Galois orbits of X_4^12 partition cleanly into 1 subgroup pullback from X_4^6, 2 Aoki-Shioda 2-coset pairs, and 4 genuinely sporadic orbits.",
+    "verdict": "confirmed",
+    "sources": [
+      "aoki-shioda-1983-fermat",
+      "shioda-1979"
+    ],
+    "metrics": {
+      "degree": 12,
+      "total_B_prim_dim": 52991,
+      "total_indecomposable_dim": 3570,
+      "total_indecomposable_orbits": 7,
+      "orbit_counts_by_class": {
+        "subgroup_pullback": 1,
+        "aoki_shioda_p_coset": 2,
+        "genuine_sporadic": 4
+      },
+      "char_counts_by_class": {
+        "subgroup_pullback": 30,
+        "aoki_shioda_p_coset": 540,
+        "genuine_sporadic": 3000
+      },
+      "primitive_orbit_count": 6,
+      "subgroup_pullbacks_exhaust_all": false,
+      "orbits": [
+        {
+          "representative": [
+            1,
+            1,
+            7,
+            7,
+            10,
+            10
+          ],
+          "gcd_with_d": 1,
+          "multiset_orbit_size": 2,
+          "ordered_orbit_size": 4,
+          "total_characters": 180,
+          "classification": "aoki_shioda_p_coset",
+          "detail": "2-coset_pair:[1, 7, 10]+[1, 7, 10]"
+        },
+        {
+          "representative": [
+            1,
+            4,
+            4,
+            7,
+            10,
+            10
+          ],
+          "gcd_with_d": 1,
+          "multiset_orbit_size": 2,
+          "ordered_orbit_size": 4,
+          "total_characters": 360,
+          "classification": "aoki_shioda_p_coset",
+          "detail": "2-coset_pair:[1, 7, 10]+[4, 4, 10]"
+        },
+        {
+          "representative": [
+            1,
+            1,
+            6,
+            9,
+            9,
+            10
+          ],
+          "gcd_with_d": 1,
+          "multiset_orbit_size": 4,
+          "ordered_orbit_size": 4,
+          "total_characters": 720,
+          "classification": "genuine_sporadic",
+          "detail": "primitive_non_p_coset_exceptional"
+        },
+        {
+          "representative": [
+            1,
+            1,
+            7,
+            8,
+            9,
+            10
+          ],
+          "gcd_with_d": 1,
+          "multiset_orbit_size": 4,
+          "ordered_orbit_size": 4,
+          "total_characters": 1440,
+          "classification": "genuine_sporadic",
+          "detail": "primitive_non_p_coset_exceptional"
+        },
+        {
+          "representative": [
+            1,
+            1,
+            8,
+            8,
+            9,
+            9
+          ],
+          "gcd_with_d": 1,
+          "multiset_orbit_size": 4,
+          "ordered_orbit_size": 4,
+          "total_characters": 360,
+          "classification": "genuine_sporadic",
+          "detail": "primitive_non_p_coset_exceptional"
+        },
+        {
+          "representative": [
+            1,
+            2,
+            8,
+            8,
+            8,
+            9
+          ],
+          "gcd_with_d": 1,
+          "multiset_orbit_size": 4,
+          "ordered_orbit_size": 4,
+          "total_characters": 480,
+          "classification": "genuine_sporadic",
+          "detail": "primitive_non_p_coset_exceptional"
+        },
+        {
+          "representative": [
+            2,
+            2,
+            8,
+            8,
+            8,
+            8
+          ],
+          "gcd_with_d": 2,
+          "multiset_orbit_size": 2,
+          "ordered_orbit_size": 2,
+          "total_characters": 30,
+          "classification": "subgroup_pullback",
+          "detail": "lifts_from_X4^6 (gcd=2)"
+        }
+      ]
+    },
+    "finding": "Exact 7-orbit partition of X_4^12 (3,570 indecomposable classes): 1 pullback from X_4^6 ([2,2,8,8,8,8], 30 chars), 2 Aoki-Shioda 2-coset pairs (540 chars), and 4 genuine sporadic primitive orbits (3,000 chars = 84.0%)."
+  },
+  {
+    "id": "HC-042",
+    "wave": 5,
+    "title": "Naive Subgroup-Pullback Exhaustion Conjecture on X_4^12, X_4^15, and X_4^21",
+    "claim": "Naive conjecture: all indecomposable Hodge orbits on composite Fermat fourfolds X_4^12, X_4^15, X_4^21 are simply divisor-subgroup pullbacks (gcd(alpha, d) > 1) from lower-degree Fermat fourfolds.",
+    "verdict": "refuted",
+    "sources": [
+      "aoki-shioda-1983-fermat",
+      "shioda-1979"
+    ],
+    "metrics": {
+      "X_4^12": {
+        "total_orbits": 7,
+        "pullback_orbits": 1,
+        "primitive_orbits": 6
+      },
+      "X_4^15": {
+        "total_orbits": 2,
+        "pullback_orbits": 0,
+        "primitive_orbits": 2
+      },
+      "X_4^21": {
+        "total_orbits": 3,
+        "pullback_orbits": 0,
+        "primitive_orbits": 3
+      }
+    },
+    "finding": "REFUTED: Subgroup pullbacks account for only 1/7 orbits (30/3,570 chars) on X_4^12, and literally 0/2 orbits on X_4^15 and 0/3 orbits on X_4^21 (since prime divisors 3, 5, 7 carry zero indecomposable orbits by Shioda's Prime-Degree Theorem!)."
+  },
+  {
+    "id": "HC-043",
+    "wave": 5,
+    "title": "Exact Aoki-Shioda p-Coset Constant-Weight Identity on X_4^6, X_4^8, X_4^10, X_4^12, X_4^15",
+    "claim": "Every Aoki-Shioda p-coset (p+1)-tuple {b, b+d/p, ..., -pb} has constant weight (p+1)/2 across all t in (Z/dZ)^x, explaining 100% of indecomposables on X_4^6, X_4^8, X_4^10.",
+    "verdict": "confirmed",
+    "sources": [
+      "aoki-shioda-1983-fermat",
+      "shioda-1979"
+    ],
+    "metrics": {
+      "p_coset_identities": [
+        {
+          "d": 6,
+          "p": 2,
+          "b": 1,
+          "tuple": [
+            1,
+            4,
+            4
+          ],
+          "expected_sum": 9,
+          "all_units_constant_weight": true,
+          "distinct_sums": [
+            9
+          ]
+        },
+        {
+          "d": 8,
+          "p": 2,
+          "b": 1,
+          "tuple": [
+            1,
+            5,
+            6
+          ],
+          "expected_sum": 12,
+          "all_units_constant_weight": true,
+          "distinct_sums": [
+            12
+          ]
+        },
+        {
+          "d": 10,
+          "p": 2,
+          "b": 1,
+          "tuple": [
+            1,
+            6,
+            8
+          ],
+          "expected_sum": 15,
+          "all_units_constant_weight": true,
+          "distinct_sums": [
+            15
+          ]
+        },
+        {
+          "d": 12,
+          "p": 2,
+          "b": 1,
+          "tuple": [
+            1,
+            7,
+            10
+          ],
+          "expected_sum": 18,
+          "all_units_constant_weight": true,
+          "distinct_sums": [
+            18
+          ]
+        },
+        {
+          "d": 15,
+          "p": 5,
+          "b": 1,
+          "tuple": [
+            1,
+            4,
+            7,
+            10,
+            10,
+            13
+          ],
+          "expected_sum": 45,
+          "all_units_constant_weight": true,
+          "distinct_sums": [
+            45
+          ]
+        }
+      ],
+      "d6_d8_d10_100pct_p_coset": true
+    },
+    "finding": "Confirmed 5/5 Aoki-Shioda p-coset identities with constant weight across all units: 100% of indecomposable classes on X_4^6 (30), X_4^8 (180), and X_4^10 (360) split cleanly into pairs of 2-coset triples!"
+  },
+  {
+    "id": "HC-044",
+    "wave": 5,
+    "title": "Genuine Aoki-Shioda Sporadic Orbits on X_4^15 (2 Orbits) and X_4^21 (3 Orbits)",
+    "claim": "Testing whether Aoki-Shioda p-coset decompositions explain all indecomposable orbits on odd composite Fermat fourfolds X_4^15 and X_4^21.",
+    "verdict": "surprising_twist",
+    "sources": [
+      "aoki-shioda-1983-fermat",
+      "shioda-1979"
+    ],
+    "metrics": {
+      "X_4^15": {
+        "degree": 15,
+        "total_B_prim_dim": 78260,
+        "total_indecomposable_dim": 2160,
+        "total_indecomposable_orbits": 2,
+        "orbit_counts_by_class": {
+          "subgroup_pullback": 0,
+          "aoki_shioda_p_coset": 1,
+          "genuine_sporadic": 1
+        },
+        "char_counts_by_class": {
+          "subgroup_pullback": 0,
+          "aoki_shioda_p_coset": 720,
+          "genuine_sporadic": 1440
+        },
+        "primitive_orbit_count": 2,
+        "subgroup_pullbacks_exhaust_all": false,
+        "orbits": [
+          {
+            "representative": [
+              1,
+              4,
+              7,
+              10,
+              10,
+              13
+            ],
+            "gcd_with_d": 1,
+            "multiset_orbit_size": 2,
+            "ordered_orbit_size": 8,
+            "total_characters": 720,
+            "classification": "aoki_shioda_p_coset",
+            "detail": "5-coset_single:[1, 4, 7, 10, 10, 13]"
+          },
+          {
+            "representative": [
+              1,
+              2,
+              7,
+              11,
+              12,
+              12
+            ],
+            "gcd_with_d": 1,
+            "multiset_orbit_size": 4,
+            "ordered_orbit_size": 8,
+            "total_characters": 1440,
+            "classification": "genuine_sporadic",
+            "detail": "primitive_non_p_coset_exceptional"
+          }
+        ]
+      },
+      "X_4^21": {
+        "degree": 21,
+        "total_B_prim_dim": 215120,
+        "total_indecomposable_dim": 8640,
+        "total_indecomposable_orbits": 3,
+        "orbit_counts_by_class": {
+          "subgroup_pullback": 0,
+          "aoki_shioda_p_coset": 0,
+          "genuine_sporadic": 3
+        },
+        "char_counts_by_class": {
+          "subgroup_pullback": 0,
+          "aoki_shioda_p_coset": 0,
+          "genuine_sporadic": 8640
+        },
+        "primitive_orbit_count": 3,
+        "subgroup_pullbacks_exhaust_all": false,
+        "orbits": [
+          {
+            "representative": [
+              1,
+              4,
+              9,
+              15,
+              16,
+              18
+            ],
+            "gcd_with_d": 1,
+            "multiset_orbit_size": 4,
+            "ordered_orbit_size": 12,
+            "total_characters": 2880,
+            "classification": "genuine_sporadic",
+            "detail": "primitive_non_p_coset_exceptional"
+          },
+          {
+            "representative": [
+              1,
+              4,
+              10,
+              13,
+              16,
+              19
+            ],
+            "gcd_with_d": 1,
+            "multiset_orbit_size": 2,
+            "ordered_orbit_size": 12,
+            "total_characters": 1440,
+            "classification": "genuine_sporadic",
+            "detail": "primitive_non_p_coset_exceptional"
+          },
+          {
+            "representative": [
+              1,
+              5,
+              8,
+              12,
+              18,
+              19
+            ],
+            "gcd_with_d": 1,
+            "multiset_orbit_size": 6,
+            "ordered_orbit_size": 12,
+            "total_characters": 4320,
+            "classification": "genuine_sporadic",
+            "detail": "primitive_non_p_coset_exceptional"
+          }
+        ]
+      },
+      "sporadic_char_fractions": {
+        "d=6": 0.0,
+        "d=8": 0.0,
+        "d=10": 0.0,
+        "d=12": 0.8403,
+        "d=15": 0.6667,
+        "d=21": 1.0
+      }
+    },
+    "finding": "SURPRISING TWIST: While 2-coset pairs explain 100% of X_4^6, X_4^8, X_4^10, genuine non-p-coset sporadic classes surge from 0% (d<=10) to 84.0% on X_4^12, 66.7% on X_4^15 (leaving [1,2,7,11,12,12]), and 100.0% (all 3 orbits, 8,640 classes!) on X_4^21 (including [1,4,10,13,16,19])!"
+  },
+  {
+    "id": "HC-045",
+    "wave": 5,
+    "title": "Stickelberger Q-Nullity vs. Genuine Sporadic Orbit Scaling Across d in {3..13, 15, 21}",
+    "claim": "Positive Stickelberger nullity(M_d) > 0 is a strict necessary gate for indecomposable Hodge orbits, while genuine non-p-coset sporadic orbits first emerge at nullity >= 3 (d = 12, 15, 21).",
+    "verdict": "confirmed",
+    "sources": [
+      "aoki-shioda-1983-fermat",
+      "shioda-1979"
+    ],
+    "metrics": {
+      "nullity_gate_zero_exceptions": true,
+      "table": [
+        {
+          "d": 3,
+          "stickelberger_nullity_Q": 0,
+          "total_indec_orbits": 0,
+          "genuine_sporadic_orbits": 0,
+          "genuine_sporadic_chars": 0
+        },
+        {
+          "d": 4,
+          "stickelberger_nullity_Q": 0,
+          "total_indec_orbits": 0,
+          "genuine_sporadic_orbits": 0,
+          "genuine_sporadic_chars": 0
+        },
+        {
+          "d": 5,
+          "stickelberger_nullity_Q": 0,
+          "total_indec_orbits": 0,
+          "genuine_sporadic_orbits": 0,
+          "genuine_sporadic_chars": 0
+        },
+        {
+          "d": 6,
+          "stickelberger_nullity_Q": 1,
+          "total_indec_orbits": 1,
+          "genuine_sporadic_orbits": 0,
+          "genuine_sporadic_chars": 0
+        },
+        {
+          "d": 7,
+          "stickelberger_nullity_Q": 0,
+          "total_indec_orbits": 0,
+          "genuine_sporadic_orbits": 0,
+          "genuine_sporadic_chars": 0
+        },
+        {
+          "d": 8,
+          "stickelberger_nullity_Q": 1,
+          "total_indec_orbits": 1,
+          "genuine_sporadic_orbits": 0,
+          "genuine_sporadic_chars": 0
+        },
+        {
+          "d": 9,
+          "stickelberger_nullity_Q": 1,
+          "total_indec_orbits": 0,
+          "genuine_sporadic_orbits": 0,
+          "genuine_sporadic_chars": 0
+        },
+        {
+          "d": 10,
+          "stickelberger_nullity_Q": 2,
+          "total_indec_orbits": 1,
+          "genuine_sporadic_orbits": 0,
+          "genuine_sporadic_chars": 0
+        },
+        {
+          "d": 11,
+          "stickelberger_nullity_Q": 0,
+          "total_indec_orbits": 0,
+          "genuine_sporadic_orbits": 0,
+          "genuine_sporadic_chars": 0
+        },
+        {
+          "d": 12,
+          "stickelberger_nullity_Q": 3,
+          "total_indec_orbits": 7,
+          "genuine_sporadic_orbits": 4,
+          "genuine_sporadic_chars": 3000
+        },
+        {
+          "d": 13,
+          "stickelberger_nullity_Q": 0,
+          "total_indec_orbits": 0,
+          "genuine_sporadic_orbits": 0,
+          "genuine_sporadic_chars": 0
+        },
+        {
+          "d": 15,
+          "stickelberger_nullity_Q": 3,
+          "total_indec_orbits": 2,
+          "genuine_sporadic_orbits": 1,
+          "genuine_sporadic_chars": 1440
+        },
+        {
+          "d": 21,
+          "stickelberger_nullity_Q": 4,
+          "total_indec_orbits": 3,
+          "genuine_sporadic_orbits": 3,
+          "genuine_sporadic_chars": 8640
+        }
+      ]
+    },
+    "finding": "Exact threshold uncovered across 13 degrees: nullity=0 -> 0 orbits (primes, d=4); nullity in {1,2} -> only p-coset/inductive classes (d=6,8,9,10); nullity >= 3 -> genuine sporadic orbits emerge at d=12 (nullity 3), d=15 (nullity 3), and d=21 (nullity 4)!"
+  },
+  {
+    "id": "HC-046",
+    "wave": 5,
+    "title": "Exact Cubic Fourfold Lattice H^4_prim(X_4^3, Z) ~= E_8^(+2) (+) U^(+2) (+) A_2",
+    "claim": "The 22x22 Gram matrix of H^4_prim(X_4^3, Z) is even of signature (20, 2) and determinant det(A_2) = 3, embedding into unimodular rank-23 H^4(X_4^3, Z) of signature (21, 2) with h^2 . h^2 = 3.",
+    "verdict": "confirmed",
+    "sources": [
+      "hassett-2000-special-cubic-fourfolds",
+      "griffiths-1969",
+      "hodge-icm-1950"
+    ],
+    "metrics": {
+      "b4_total": 23,
+      "h22": 21,
+      "h31": 1,
+      "full_signature": [
+        21,
+        2
+      ],
+      "prim_rank": 22,
+      "prim_signature": [
+        20,
+        2
+      ],
+      "det_E8": 1,
+      "det_U": -1,
+      "det_A2": 3,
+      "det_H4_prim": 3,
+      "prim_lattice_is_even": true,
+      "h2_self_intersection": 3,
+      "A2_embedded_matches": true
+    },
+    "finding": "Exact 22x22 integer Gram verification complete: H^4_prim(X_4^3, Z) is even, signature (20, 2), det = 3 = det(A_2), orthogonal complement of h^2=(1,1,1) (h^2.h^2=3) inside unimodular sig (21, 2) H^4(X_4^3, Z)."
+  },
+  {
+    "id": "HC-047",
+    "wave": 5,
+    "title": "Exact Hassett Special Discriminant Spectrum C_d for d <= 100",
+    "claim": "Exactly 31 non-empty Hassett special divisors C_d exist for d <= 100 (d > 6, d == 0, 2 mod 6), of which exactly 9 satisfy Hassett's untwisted-K3 admissibility condition (**): 14, 26, 38, 42, 62, 74, 78, 86, 98.",
+    "verdict": "confirmed",
+    "sources": [
+      "hassett-2000-special-cubic-fourfolds",
+      "deligne-clay-2000"
+    ],
+    "metrics": {
+      "max_d": 100,
+      "total_special_discriminants": 31,
+      "all_special": [
+        8,
+        12,
+        14,
+        18,
+        20,
+        24,
+        26,
+        30,
+        32,
+        36,
+        38,
+        42,
+        44,
+        48,
+        50,
+        54,
+        56,
+        60,
+        62,
+        66,
+        68,
+        72,
+        74,
+        78,
+        80,
+        84,
+        86,
+        90,
+        92,
+        96,
+        98
+      ],
+      "untwisted_k3_admissible": [
+        14,
+        26,
+        38,
+        42,
+        62,
+        74,
+        78,
+        86,
+        98
+      ],
+      "untwisted_k3_count": 9,
+      "non_untwisted_k3": [
+        8,
+        12,
+        18,
+        20,
+        24,
+        30,
+        32,
+        36,
+        44,
+        48,
+        50,
+        54,
+        56,
+        60,
+        66,
+        68,
+        72,
+        80,
+        84,
+        90,
+        92,
+        96
+      ],
+      "non_untwisted_k3_count": 22,
+      "twisted_only_k3": [
+        8,
+        18,
+        24,
+        32,
+        50,
+        54,
+        56,
+        72,
+        96
+      ],
+      "strictly_non_k3": [
+        12,
+        20,
+        30,
+        36,
+        44,
+        48,
+        60,
+        66,
+        68,
+        80,
+        84,
+        90,
+        92
+      ],
+      "twisted_k3_equiv_qsqrt3_norm_all_d": true,
+      "d50_passes_4_9_and_twisted_but_fails_untwisted": true
+    },
+    "finding": "Exact enumeration for d <= 100: 31 Hassett special divisors partition into 9 untwisted-K3 admissible ([14, 26, 38, 42, 62, 74, 78, 86, 98]) and 22 non-untwisted-K3 discriminants (starting with 8, 12, 18, 20, 24, 30, 32, 36, 44, 48, 50)."
+  },
+  {
+    "id": "HC-048",
+    "wave": 5,
+    "title": "Naive Conjecture: All Special Cubic Fourfolds C_d Have an Associated Untwisted K3 Surface",
+    "claim": "Naive conjecture: because cubic fourfolds have K3-like middle Hodge numbers [0,1,21,1,0], every Hassett special divisor C_d admits an associated untwisted K3 surface.",
+    "verdict": "refuted",
+    "sources": [
+      "hassett-2000-special-cubic-fourfolds",
+      "deligne-clay-2000"
+    ],
+    "metrics": {
+      "total_special_d_le_100": 31,
+      "untwisted_k3_count": 9,
+      "non_untwisted_k3_count": 22,
+      "failure_fraction": 0.7097,
+      "first_counterexamples": [
+        8,
+        12,
+        18,
+        20,
+        24,
+        30,
+        32,
+        36,
+        44,
+        48
+      ]
+    },
+    "finding": "REFUTED: 22 of 31 Hassett special divisors (71.0%) for d <= 100 FAIL untwisted-K3 admissibility \u2014 failing at the very first special divisor d = 8 (cubics containing a plane, 4 | 8) and d = 12 (cubic scroll, 4 | 12)!"
+  },
+  {
+    "id": "HC-049",
+    "wave": 5,
+    "title": "Unified Q(sqrt(-3)) Norm Bridge: Huybrechts Twisted-K3 Admissibility vs. Hassett Untwisted-K3 (d = 50 Twist!)",
+    "claim": "Testing whether Huybrechts' twisted-K3 condition (**') on C_d coincides identically with Wave 4's norm condition d/2 in N(Q(sqrt(-3))^x), and separating d=50 from Hassett (**).",
+    "verdict": "surprising_twist",
+    "sources": [
+      "hassett-2000-special-cubic-fourfolds",
+      "weil-1977"
+    ],
+    "metrics": {
+      "twisted_k3_equiv_qsqrt3_norm_31_of_31": true,
+      "twisted_only_k3_d_le_100": [
+        8,
+        18,
+        24,
+        32,
+        50,
+        54,
+        56,
+        72,
+        96
+      ],
+      "strictly_non_k3_d_le_100": [
+        12,
+        20,
+        30,
+        36,
+        44,
+        48,
+        60,
+        66,
+        68,
+        80,
+        84,
+        90,
+        92
+      ],
+      "d50_twist_verified": true
+    },
+    "finding": "SURPRISING TWIST: Across 31/31 special discriminants d <= 100, Huybrechts twisted-K3 admissibility (**') is IDENTICAL to Wave 4's Weil norm test d/2 in N(Q(sqrt(-3))^x)! Moreover, d = 50 = 2 * 5^2 (4 nmid 50, 9 nmid 50, v_5=2 even) is the FIRST discriminant that passes twisted-K3 (50/2 = 25 is a norm) yet FAILS Hassett's untwisted-K3 condition (**), alongside twisted-only {8, 18, 24, 32, 50, 54, 56, 72, 96} vs. strictly non-K3 {12, 20, 30, 36, 44, 48, ...}!"
+  },
+  {
+    "id": "HC-050",
+    "wave": 5,
+    "title": "Exact Rank-2 Special Lattice K_d = <h^2, T> Realizability Audit (d <= 50)",
+    "claim": "Every Hassett special discriminant d in (6, 50] admits an explicit integer rank-2 lattice [[3, tau], [tau, T^2]] satisfying det(K_d) = 3 T^2 - tau^2 = d and Wu parity T^2 == tau (mod 2).",
+    "verdict": "confirmed",
+    "sources": [
+      "hassett-2000-special-cubic-fourfolds"
+    ],
+    "metrics": {
+      "max_d": 50,
+      "count": 15,
+      "all_realized_exact": true,
+      "realizations": [
+        {
+          "d": 8,
+          "tau_degree": 1,
+          "T_self_int": 3,
+          "det_Kd": 8,
+          "wu_parity_ok": true,
+          "untwisted_k3": false
+        },
+        {
+          "d": 12,
+          "tau_degree": 3,
+          "T_self_int": 7,
+          "det_Kd": 12,
+          "wu_parity_ok": true,
+          "untwisted_k3": false
+        },
+        {
+          "d": 14,
+          "tau_degree": 4,
+          "T_self_int": 10,
+          "det_Kd": 14,
+          "wu_parity_ok": true,
+          "untwisted_k3": true
+        },
+        {
+          "d": 18,
+          "tau_degree": 3,
+          "T_self_int": 9,
+          "det_Kd": 18,
+          "wu_parity_ok": true,
+          "untwisted_k3": false
+        },
+        {
+          "d": 20,
+          "tau_degree": 1,
+          "T_self_int": 7,
+          "det_Kd": 20,
+          "wu_parity_ok": true,
+          "untwisted_k3": false
+        },
+        {
+          "d": 24,
+          "tau_degree": 3,
+          "T_self_int": 11,
+          "det_Kd": 24,
+          "wu_parity_ok": true,
+          "untwisted_k3": false
+        },
+        {
+          "d": 26,
+          "tau_degree": 1,
+          "T_self_int": 9,
+          "det_Kd": 26,
+          "wu_parity_ok": true,
+          "untwisted_k3": true
+        },
+        {
+          "d": 30,
+          "tau_degree": 3,
+          "T_self_int": 13,
+          "det_Kd": 30,
+          "wu_parity_ok": true,
+          "untwisted_k3": false
+        },
+        {
+          "d": 32,
+          "tau_degree": 1,
+          "T_self_int": 11,
+          "det_Kd": 32,
+          "wu_parity_ok": true,
+          "untwisted_k3": false
+        },
+        {
+          "d": 36,
+          "tau_degree": 3,
+          "T_self_int": 15,
+          "det_Kd": 36,
+          "wu_parity_ok": true,
+          "untwisted_k3": false
+        },
+        {
+          "d": 38,
+          "tau_degree": 1,
+          "T_self_int": 13,
+          "det_Kd": 38,
+          "wu_parity_ok": true,
+          "untwisted_k3": true
+        },
+        {
+          "d": 42,
+          "tau_degree": 3,
+          "T_self_int": 17,
+          "det_Kd": 42,
+          "wu_parity_ok": true,
+          "untwisted_k3": true
+        },
+        {
+          "d": 44,
+          "tau_degree": 1,
+          "T_self_int": 15,
+          "det_Kd": 44,
+          "wu_parity_ok": true,
+          "untwisted_k3": false
+        },
+        {
+          "d": 48,
+          "tau_degree": 3,
+          "T_self_int": 19,
+          "det_Kd": 48,
+          "wu_parity_ok": true,
+          "untwisted_k3": false
+        },
+        {
+          "d": 50,
+          "tau_degree": 1,
+          "T_self_int": 17,
+          "det_Kd": 50,
+          "wu_parity_ok": true,
+          "untwisted_k3": false
+        }
+      ]
+    },
+    "finding": "100% exact realization across all 15 Hassett special discriminants d <= 50 (including d=8 plane [tau=1, T^2=3], d=12 cubic scroll [tau=3, T^2=7], and d=14 quartic scroll [tau=4, T^2=10])."
+  }
+]

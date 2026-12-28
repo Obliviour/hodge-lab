@@ -13,5 +13,6 @@ lean_lib «HodgeLab» where
     `HodgeLab.Basic,
     `HodgeLab.CochainComplex,
     `HodgeLab.FermatShioda,
+    `HodgeLab.ExteriorHodgeStar,
     `HodgeLab.Audit
   ]

@@ -39,7 +39,7 @@ def test_campaign1_honest_refutations_and_twists_present():
 
 def test_hypothesis_ledger_synced_with_campaign1_json():
     ledger = yaml.safe_load((REPO_ROOT / "wiki" / "research" / "hypothesis_ledger.yaml").read_text(encoding="utf-8"))
-    hyps = ledger["hypotheses"]
+    hyps = [h for h in ledger["hypotheses"] if h.get("campaign") == 1]
     assert len(hyps) == 30
 
     json_records = []

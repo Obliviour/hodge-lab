@@ -101,3 +101,61 @@ sources:
     published: "2026"
     ingested_on: "2026-12-26"
     status: ingested
+
+  - id: arxiv-2612-32557-hodge-cm-abelian
+    title: "On the Hodge, Tate, and Standard Conjectures for Abelian Varieties"
+    author: "OpenAI Mathematical Research Team"
+    kind: external_reference
+    venue: "arXiv:2612.32557 (Dec 19, 2026 — CM abelian varieties via Hazama codimension-2 reduction & Bergeron-van Hoften-Sempliner ball quotients; non-CM general abelian varieties remain open)"
+    url: "https://arxiv.org/abs/2612.32557"
+    published: "2026-12-19"
+    ingested_on: "2026-12-28"
+    status: ingested
+
+  - id: arxiv-2612-01140-hodge-kumn-hk
+    title: "On the Hodge Conjecture for Hyper-Kähler Varieties of Kum^n-type"
+    author: "arXiv:2612.01140 Authors"
+    kind: external_reference
+    venue: "arXiv:2612.01140 (Dec 2, 2026)"
+    url: "https://arxiv.org/abs/2612.01140"
+    published: "2026-12-02"
+    ingested_on: "2026-12-28"
+    status: ingested
+
+  - id: arxiv-2602-19835-mumford-tate-monodromy
+    title: "Algebraic Monodromy Groups and the Mumford–Tate Conjecture"
+    author: "arXiv:2602.19835 Authors"
+    kind: external_reference
+    venue: "arXiv:2602.19835v3 (Dec 9, 2026)"
+    url: "https://arxiv.org/abs/2602.19835"
+    published: "2026-12-09"
+    ingested_on: "2026-12-28"
+    status: ingested
+
+  - id: arxiv-2612-07478-likely-intersections-mt
+    title: "On the Likelihood of Likely Intersections in Families of Abelian Varieties"
+    author: "arXiv:2612.07478 Authors"
+    kind: external_reference
+    venue: "arXiv:2612.07478 (Dec 4, 2026)"
+    url: "https://arxiv.org/abs/2612.07478"
+    published: "2026-12-04"
+    ingested_on: "2026-12-28"
+    status: ingested
+
+  - id: hassett-2000-special-cubic-fourfolds
+    title: "Special Cubic Fourfolds"
+    author: "Brendan Hassett"
+    kind: external_reference
+    venue: "Compositio Mathematica 120(1), pp. 1-23"
+    published: "2000"
+    ingested_on: "2026-12-28"
+    status: ingested
+
+  - id: aoki-shioda-1983-fermat
+    title: "Generators of the Néron–Severi Group of a Fermat Surface / Inductive Structure on Fermat Fourfolds"
+    author: "Noboru Aoki, Tetsuji Shioda"
+    kind: external_reference
+    venue: "Arithmetic and Geometry (Progress in Mathematics 35), Birkhäuser, pp. 1-12"
+    published: "1983"
+    ingested_on: "2026-12-28"
+    status: ingested
